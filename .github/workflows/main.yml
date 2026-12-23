@@ -1,0 +1,50 @@
+name: Build PropInd TWA APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Install Android SDK & Bubblewrap
+        run: |
+          npm install -g @bubblewrap/cli
+          mkdir -p android-sdk/cmdline-tools
+          curl -sSL https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -o cmdline.zip
+          unzip -q cmdline.zip -d android-sdk/cmdline-tools
+          mv android-sdk/cmdline-tools/cmdline-tools android-sdk/cmdline-tools/latest
+          yes | android-sdk/cmdline-tools/latest/bin/sdkmanager --sdk_root=$(pwd)/android-sdk "platforms;android-34" "build-tools;34.0.0" "platform-tools"
+          echo "ANDROID_HOME=$(pwd)/android-sdk" >> $GITHUB_ENV
+
+      - name: Generate TWA Project
+        run: |
+          mkdir -p app && cd app
+          bubblewrap init --manifest=https://patient-sky-81fc.vigneshramesh1509-ed4.workers.dev/manifest.json --yes
+
+      - name: Build Signed APK & AAB
+        run: |
+          cd app
+          bubblewrap build --skipPwaValidation
+
+      - name: Upload APK & AAB Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: propind-commercial-android
+          path: |
+            app/app-release-signed.apk
+            app/app-release-bundle.aab
