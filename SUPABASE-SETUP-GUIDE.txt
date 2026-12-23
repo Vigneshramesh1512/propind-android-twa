@@ -1,0 +1,53 @@
+PropInd Commercial — Supabase Upgrade & Mobile Fix Guide (v3)
+=============================================================
+Prepared for: Vignesh R (Exclusive Mediator Desk)
+
+WHAT IS UPGRADED IN THIS KIT
+----------------------------
+1. Mobile header fixed: No more clipped "PropInd Commercia" or double-line buttons on phone screens.
+2. Hardened supabase-schema-v2.sql:
+   - Public tables contain ZERO owner/buyer phone, email, or survey columns.
+   - private_vault & admin_inbox locked STRICTLY to your authenticated Admin account (RLS).
+   - Server-side Anti-Bypass Contact Blocker inside PostgreSQL RPC functions.
+   - Global desk_settings table so your Call/WhatsApp/Email updates live across India.
+   - Auto-generated non-colliding IDs (PROP-1015+, REQ-2007+, MSG-3001+).
+3. Tiny supabase-config.js: Only paste 3 values — no need to edit index.html!
+4. Real Email + Password Admin Sign-In replaces the frontend 2026 PIN in Live Mode.
+
+STEP 1: CREATE SUPABASE PROJECT (FREE STARTER TIER)
+---------------------------------------------------
+1. Open supabase.com -> Sign in -> Create a new Project (choose Mumbai region ap-south-1 if available).
+2. Wait ~1–2 minutes until project status turns Ready/Healthy.
+
+STEP 2: CREATE YOUR ONE EXCLUSIVE ADMIN ACCOUNT
+-----------------------------------------------
+1. Open Authentication -> Users -> Add user / Create new user.
+2. Enter your Admin email + a strong password (enable "Auto Confirm User" if shown).
+3. Open Authentication -> Sign In / Providers (or Settings) and turn OFF "Allow new users to sign up"
+   so nobody else can create an account on your project.
+
+STEP 3: RUN THE DATABASE SCHEMA
+-------------------------------
+1. Open `supabase-schema-v2.sql` from this folder in a text editor.
+2. Find `YOUR_ADMIN_EMAIL_HERE` (line 31) and replace it with your exact Admin email from Step 2.
+3. Paste the whole SQL into Supabase -> SQL Editor -> New query -> Run.
+
+STEP 4: FILL `supabase-config.js`
+---------------------------------
+1. In Supabase Project Settings -> API (or API Keys), copy:
+   - Project URL (starts with https://...supabase.co)
+   - Public "anon" / "Publishable" key (NEVER copy the service_role / secret key!)
+2. Open `supabase-config.js` and paste:
+   - SUPABASE_URL: 'https://your-project.supabase.co'
+   - SUPABASE_ANON_KEY: 'your-anon-or-publishable-key'
+   - ADMIN_EMAIL: 'your-admin-email@domain.com'
+
+STEP 5: RE-UPLOAD TO CLOUDFLARE WORKERS
+---------------------------------------
+1. Go to dash.cloudflare.com -> open your existing Worker project -> Deployments / Upload assets.
+2. Upload the full unzipped `propind-supabase-kit` folder (with your filled `supabase-config.js`).
+3. Open your live workers.dev URL -> refresh once (SW updates to propind-pwa-v2 automatically).
+4. Top status pill turns green: `● Live Cloud`!
+5. Open Admin -> Sign in with your Admin email & password:
+   - Contact Settings -> Add your real Call/WhatsApp/Email -> Save (syncs to all phones!).
+   - Optional: Tap "Load 14 Sample Properties + 6 Mandates" to test live, then "Clear All Sample Demo Listings" before public launch.

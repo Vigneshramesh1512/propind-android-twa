@@ -1,0 +1,2365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PropInd Commercial (NilamHub Pan-India) — Zero-Fee Exclusive Mediator Edition</title>
+  <meta name="description" content="Pan-India B2B Commercial & Industrial Real Estate Marketplace. ₹0 platform fees, strict blind-teaser privacy firewall, exclusively mediated by Vignesh R." />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="PropInd" />
+  <meta property="og:title" content="PropInd Commercial — Pan-India Property Desk" />
+  <meta property="og:description" content="₹0 platform fees, strict blind-teaser firewall, zero direct buyer–seller leaks. Exclusively mediated by Vignesh R." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="og-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PropInd Commercial — Pan-India Property Desk" />
+  <meta name="twitter:description" content="₹0 platform fees • Blind teaser commercial property marketplace • Exclusive desk: Vignesh R." />
+  <meta name="twitter:image" content="og-preview.png" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --slate: #475569;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --emerald: #059669;
+      --emerald-d: #047857;
+      --emerald-soft: #ecfdf5;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --blue: #2563eb;
+      --blue-soft: #eff6ff;
+      --radius: 14px;
+      --shadow: 0 1px 3px rgba(15,23,42,0.06), 0 6px 18px rgba(15,23,42,0.04);
+      --shadow-lg: 0 18px 45px rgba(15,23,42,0.18);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--navy);
+      font-family: 'Inter', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+    .hidden { display: none !important; }
+
+    /* Top trust strip */
+    .trust-strip {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 11.5px;
+      padding: 7px 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .trust-strip-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; gap: 6px 16px;
+      align-items: center; justify-content: center;
+      text-align: center;
+    }
+    .trust-pill { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+    .dot-emerald { width: 8px; height: 8px; border-radius: 50%; background: #10b981; display: inline-block; flex-shrink: 0; }
+    .dot-amber { width: 8px; height: 8px; border-radius: 50%; background: #f59e0b; display: inline-block; flex-shrink: 0; }
+    .mode-pill {
+      padding: 2px 8px; border-radius: 99px; font-size: 10.5px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .mode-live { background: rgba(16,185,129,0.2); color: #a7f3d0; border: 1px solid rgba(16,185,129,0.45); }
+    .mode-demo { background: rgba(245,158,11,0.2); color: #fde68a; border: 1px solid rgba(245,158,11,0.45); }
+
+    /* Navbar — Mobile Overflow Fixed */
+    .navbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 11px 14px; gap: 10px;
+    }
+    .brand { display: flex; align-items: center; gap: 9px; cursor: pointer; min-width: 0; flex: 1 1 auto; }
+    .brand-logo {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy) 0%, #1d4ed8 100%);
+      display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 15px; flex-shrink: 0;
+    }
+    .brand-text { line-height: 1.15; min-width: 0; overflow: hidden; }
+    .brand-name {
+      font-weight: 800; font-size: 15.5px; color: var(--navy);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .brand-sub { font-size: 11px; color: var(--emerald-d); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nav-links { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .nav-btn {
+      border: none; background: transparent; color: var(--slate);
+      font-weight: 600; font-size: 13px; padding: 8px 11px;
+      border-radius: 9px; cursor: pointer; transition: .15s ease;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    }
+    .nav-btn:hover { background: #f1f5f9; color: var(--navy); }
+    .nav-btn.active { background: var(--navy); color: #fff; }
+    .nav-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .lang-toggle {
+      border: 1px solid var(--border); background: #fff; color: var(--navy);
+      font-weight: 700; font-size: 12px; padding: 7px 10px; border-radius: 99px;
+      cursor: pointer; white-space: nowrap; flex-shrink: 0;
+    }
+    .lang-toggle:hover { border-color: var(--navy); }
+    .nav-contact-btn { white-space: nowrap; flex-shrink: 0; }
+    .badge-count {
+      background: var(--emerald); color: #fff; border-radius: 99px;
+      font-size: 10px; padding: 1px 6px; font-weight: 700;
+    }
+    .badge-amber { background: var(--amber); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #064e3b 100%);
+      color: #fff;
+      padding: 34px 16px 30px;
+    }
+    .hero-inner { max-width: 1200px; margin: 0 auto; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .h-badge {
+      font-size: 11px; font-weight: 700; padding: 5px 11px; border-radius: 99px;
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18);
+      color: #f8fafc; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .h-badge.free { background: rgba(16,185,129,0.22); border-color: rgba(16,185,129,0.45); color: #a7f3d0; }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(23px, 4vw, 38px); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+    .hero p { margin: 0 0 20px; max-width: 720px; color: #cbd5e1; font-size: 14.5px; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+    .hero-stats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; }
+    .stat-box {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px; padding: 12px 14px;
+    }
+    .stat-val { font-size: 20px; font-weight: 800; color: #fff; }
+    .stat-lbl { font-size: 11px; color: #cbd5e1; margin-top: 2px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 10px 16px; border-radius: 10px; border: 1px solid transparent;
+      font-weight: 700; font-size: 13px; cursor: pointer; transition: .15s ease;
+    }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary { background: var(--emerald); color: #fff; }
+    .btn-primary:hover:not(:disabled) { background: var(--emerald-d); }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-navy:hover:not(:disabled) { background: var(--navy-2); }
+    .btn-amber { background: var(--amber); color: #fff; }
+    .btn-amber:hover:not(:disabled) { background: #b45309; }
+    .btn-outline { background: #fff; color: var(--navy); border-color: var(--border); }
+    .btn-outline:hover:not(:disabled) { border-color: var(--navy); background: #f8fafc; }
+    .btn-ghost-light { background: rgba(255,255,255,0.1); color: #fff; border-color: rgba(255,255,255,0.22); }
+    .btn-ghost-light:hover { background: rgba(255,255,255,0.18); }
+    .btn-danger { background: var(--danger); color: #fff; }
+    .btn-sm { padding: 7px 11px; font-size: 12px; border-radius: 8px; }
+    .btn-block { width: 100%; }
+
+    /* Cards & Layout */
+    .main-section { padding: 22px 0 92px; }
+    .panel {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow);
+    }
+    .filter-bar {
+      display: grid; grid-template-columns: 2fr 1.2fr 1.2fr 1fr 1fr auto; gap: 10px;
+      align-items: end; margin-bottom: 16px;
+    }
+    .field label {
+      display: block; font-size: 11px; font-weight: 700; color: var(--slate);
+      margin-bottom: 5px; text-transform: uppercase; letter-spacing: .04em;
+    }
+    .input, .select, .textarea {
+      width: 100%; border: 1px solid var(--border); border-radius: 9px;
+      padding: 9px 11px; font-size: 13px; background: #fff; color: var(--navy);
+      outline: none; transition: border-color .15s;
+    }
+    .input:focus, .select:focus, .textarea:focus { border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(5,150,105,0.12); }
+    .textarea { resize: vertical; min-height: 82px; }
+
+    .section-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 14px;
+    }
+    .section-head h2 { margin: 0; font-size: 20px; font-weight: 800; }
+    .muted { color: var(--muted); font-size: 13px; }
+    .view-toggle { display: inline-flex; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; background: #fff; }
+    .view-toggle button {
+      border: none; background: transparent; padding: 7px 12px; font-size: 12px; font-weight: 700;
+      cursor: pointer; color: var(--slate);
+    }
+    .view-toggle button.active { background: var(--navy); color: #fff; }
+
+    /* Grid cards */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .grid-3-sm { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
+    .prop-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .prop-card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(15,23,42,0.09); }
+    .prop-art { position: relative; height: 146px; background: #e2e8f0; overflow: hidden; }
+    .prop-art svg { width: 100%; height: 100%; display: block; }
+    .art-top-badges {
+      position: absolute; top: 9px; left: 9px; right: 9px;
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 6px;
+    }
+    .tag {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 99px;
+      background: rgba(15,23,42,0.84); color: #fff; white-space: nowrap;
+    }
+    .tag-emerald { background: var(--emerald); color: #fff; }
+    .tag-amber { background: var(--amber); color: #fff; }
+    .tag-soft-emerald { background: var(--emerald-soft); color: var(--emerald-d); border: 1px solid #a7f3d0; }
+    .tag-soft-amber { background: var(--amber-soft); color: #b45309; border: 1px solid #fde68a; }
+    .tag-soft-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid #bfdbfe; }
+    .tag-soft-red { background: var(--danger-soft); color: var(--danger); border: 1px solid #fecaca; }
+    .tag-soft-slate { background: #f1f5f9; color: var(--slate); border: 1px solid var(--border); }
+    .prop-body { padding: 14px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
+    .prop-id-row { display: flex; justify-content: space-between; align-items: center; font-size: 11px; color: var(--muted); font-weight: 700; }
+    .prop-title { margin: 0; font-size: 15px; font-weight: 800; line-height: 1.3; color: var(--navy); }
+    .prop-loc { font-size: 12.5px; color: var(--slate); }
+    .prop-price-row { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px dashed var(--border); padding-top: 8px; margin-top: auto; gap: 8px; }
+    .prop-price { font-size: 18px; font-weight: 800; color: var(--emerald-d); }
+    .prop-area { font-size: 12px; font-weight: 700; color: var(--navy-2); text-align: right; }
+    .prop-specs { display: flex; flex-wrap: wrap; gap: 5px; }
+    .prop-actions { display: flex; gap: 6px; padding-top: 4px; }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 780px; }
+    th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    th { background: #f1f5f9; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; color: var(--slate); font-weight: 800; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+
+    /* Banners / Alerts */
+    .alert {
+      padding: 11px 13px; border-radius: 10px; font-size: 12.5px; font-weight: 500;
+      display: flex; gap: 9px; align-items: flex-start; border: 1px solid transparent;
+    }
+    .alert-emerald { background: var(--emerald-soft); border-color: #a7f3d0; color: #065f46; }
+    .alert-amber { background: var(--amber-soft); border-color: #fde68a; color: #92400e; }
+    .alert-red { background: var(--danger-soft); border-color: #fecaca; color: #991b1b; }
+    .alert-blue { background: var(--blue-soft); border-color: #bfdbfe; color: #1e40af; }
+
+    .firewall-warn {
+      margin-top: 6px; padding: 8px 10px; border-radius: 8px;
+      background: var(--danger-soft); border: 1px solid #fca5a5; color: #991b1b;
+      font-size: 12px; font-weight: 600;
+    }
+    .input-blocked { border-color: var(--danger) !important; background: #fff5f5 !important; }
+
+    /* Split Form Box */
+    .vault-box {
+      border: 1.5px dashed #f59e0b; background: #fffbeb;
+      border-radius: 12px; padding: 14px; margin-top: 16px;
+    }
+    .vault-box h4 { margin: 0 0 4px; font-size: 13.5px; color: #92400e; }
+
+    /* Sub-tabs */
+    .sub-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .sub-tab {
+      border: 1px solid var(--border); background: #fff; color: var(--slate);
+      padding: 8px 14px; border-radius: 99px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }
+    .sub-tab.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15,23,42,0.62);
+      display: flex; align-items: center; justify-content: center;
+      padding: 16px; z-index: 80; overflow-y: auto;
+    }
+    .modal {
+      background: #fff; border-radius: 16px; max-width: 720px; width: 100%;
+      max-height: 92vh; overflow-y: auto; box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    .modal-head {
+      padding: 16px 20px; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+      position: sticky; top: 0; background: #fff; z-index: 2;
+    }
+    .modal-head h3 { margin: 0; font-size: 18px; font-weight: 800; }
+    .modal-body { padding: 18px 20px; }
+    .modal-close {
+      border: 1px solid var(--border); background: #f8fafc; width: 32px; height: 32px;
+      border-radius: 99px; cursor: pointer; font-weight: 800; font-size: 16px; flex-shrink: 0;
+    }
+    .spec-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin: 14px 0; }
+    .spec-tile { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .spec-tile .k { font-size: 10.5px; color: var(--muted); font-weight: 700; text-transform: uppercase; }
+    .spec-tile .v { font-size: 13.5px; font-weight: 800; margin-top: 2px; }
+
+    /* Toast */
+    .toast {
+      position: fixed; bottom: 82px; left: 50%; transform: translateX(-50%);
+      background: var(--navy); color: #fff; padding: 10px 18px; border-radius: 99px;
+      font-size: 13px; font-weight: 700; box-shadow: var(--shadow-lg);
+      z-index: 120; max-width: 92vw; text-align: center;
+    }
+
+    /* Footer */
+    footer { background: var(--navy); color: #94a3b8; padding: 28px 16px 86px; font-size: 12.5px; }
+    .footer-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 20px;
+    }
+    footer h4 { color: #fff; margin: 0 0 8px; font-size: 13.5px; }
+
+    /* Mobile bottom bar */
+    .mobile-nav {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 45;
+      background: #fff; border-top: 1px solid var(--border);
+      padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+      grid-template-columns: repeat(5, 1fr); gap: 2px;
+    }
+    .mob-btn {
+      border: none; background: transparent; padding: 6px 2px; border-radius: 8px;
+      font-size: 10px; font-weight: 700; color: var(--muted); cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+    }
+    .mob-btn.active { color: var(--emerald-d); background: var(--emerald-soft); }
+    .mob-ico { font-size: 16px; line-height: 1; }
+
+    /* Donut & Converter */
+    .emi-flex { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 14px; }
+    .converter-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 12px; }
+    .conv-card { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .conv-card .u { font-size: 11px; color: var(--muted); font-weight: 700; }
+    .conv-card .val { font-size: 16px; font-weight: 800; color: var(--navy); margin-top: 2px; }
+
+    /* Pitch box */
+    .pitch-out {
+      background: #0f172a; color: #e2e8f0; border-radius: 10px; padding: 14px;
+      font-size: 12.5px; white-space: pre-wrap; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      max-height: 300px; overflow-y: auto; line-height: 1.55;
+    }
+
+    @media (max-width: 1040px) {
+      .filter-bar { grid-template-columns: 1fr 1fr 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .nav-links { display: none; }
+      .mobile-nav { display: grid; }
+      .footer-inner { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .filter-bar { grid-template-columns: 1fr 1fr; }
+      .filter-bar .field-search { grid-column: 1 / -1; }
+      .filter-bar .btn-reset-col { grid-column: 1 / -1; }
+      .grid-3, .grid-2, .grid-3-sm, .spec-grid, .converter-grid { grid-template-columns: 1fr; }
+      .hero-stats { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .brand-sub { display: none; }
+      .hide-mobile { display: none !important; }
+      .brand-logo { width: 34px; height: 34px; font-size: 14px; }
+      .brand-name { font-size: 14.5px; }
+      .nav-inner { padding: 9px 12px; gap: 8px; }
+      .lang-toggle { font-size: 11.5px; padding: 6px 9px; }
+      .nav-contact-btn { padding: 7px 11px; font-size: 12px; }
+    }
+    @media print {
+      .trust-strip, .navbar, .mobile-nav, footer, .no-print { display: none !important; }
+      .modal-backdrop { position: static; background: none; padding: 0; }
+      .modal { max-height: none; box-shadow: none; border: 1px solid #cbd5e1; }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP PRIVACY & ZERO FEE STRIP -->
+  <div class="trust-strip">
+    <div class="trust-strip-inner">
+      <span class="trust-pill"><span class="dot-emerald"></span> <span data-i18n="strip_free">₹0 Platform Fees • 100% Free to Use</span></span>
+      <span class="trust-pill"><span class="dot-amber"></span> <span data-i18n="strip_firewall">Zero Direct Buyer–Seller Contact</span></span>
+      <span class="trust-pill">🛡️ <span data-i18n="strip_exclusive">Exclusive Desk:</span> <span id="strip-mediator-name">Vignesh R</span></span>
+      <span id="cloud-mode-pill" class="mode-pill mode-demo">Checking backend...</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR (Mobile Overflow Fixed) -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand" onclick="switchTab('explore')">
+        <div class="brand-logo">PI</div>
+        <div class="brand-text">
+          <div class="brand-name">PropInd<span class="hide-mobile"> Commercial</span></div>
+          <div class="brand-sub" data-i18n="brand_sub">NilamHub Pan-India • ₹0 Fee Desk</div>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <button class="nav-btn active" data-tab="explore" onclick="switchTab('explore')">🏢 <span data-i18n="nav_explore">Explore</span></button>
+        <button class="nav-btn" data-tab="requirements" onclick="switchTab('requirements')">📋 <span data-i18n="nav_req">Requirements</span></button>
+        <button class="nav-btn" data-tab="post" onclick="switchTab('post')">➕ <span data-i18n="nav_post">Post Free</span></button>
+        <button class="nav-btn" data-tab="tools" onclick="switchTab('tools')">🧮 <span data-i18n="nav_tools">Tools & Pitch</span></button>
+        <button class="nav-btn" data-tab="saved" onclick="switchTab('saved')">⭐ <span data-i18n="nav_saved">Saved</span> <span id="nav-saved-cnt" class="badge-count hidden">0</span></button>
+        <button class="nav-btn" data-tab="admin" onclick="switchTab('admin')">🔐 <span data-i18n="nav_admin">Admin</span> <span id="nav-admin-cnt" class="badge-count badge-amber hidden">0</span></button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="lang-btn" onclick="toggleLang()">தமிழ்</button>
+        <button class="btn btn-primary btn-sm nav-contact-btn" onclick="openContactModal({type:'General Desk Inquiry'})">
+          <span data-i18n="btn_contact_desk">Contact</span><span class="hide-mobile" id="nav-mediator-short"> Vignesh R</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SETUP PENDING NOTICE (shown only if supabase-config.js isn't filled in yet) -->
+  <div id="setup-banner" class="container hidden" style="margin-top:12px;">
+    <div class="alert alert-amber">
+      <span>⚙️</span>
+      <span><strong>Supabase Setup Pending:</strong> Edit <code>supabase-config.js</code> with your Project URL &amp; public <strong>anon / Publishable</strong> key to switch on Live Cloud sync across India. Currently running in local browser demo preview — avoid entering real confidential owner phone numbers until connected.</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero-section">
+    <div class="hero-inner">
+      <div class="hero-badges">
+        <span class="h-badge free">✓ <span data-i18n="hb_free">100% Free • ₹0 Listing & Search Fee</span></span>
+        <span class="h-badge">🔒 <span data-i18n="hb_firewall">Blind Teaser Firewall</span></span>
+        <span class="h-badge">🇮🇳 <span data-i18n="hb_india">Pan-India B2B & Commercial</span></span>
+      </div>
+      <h1 data-i18n="hero_title">Pan-India Commercial & Industrial Property Desk</h1>
+      <p data-i18n="hero_desc">Industrial land, 3PL warehouses, commercial complexes, IT parks & retail corridors across India. Zero platform fees, zero direct buyer–seller phone leaks — every inquiry, site visit & NCNDA routes exclusively through Vignesh R.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-primary" onclick="switchTab('explore')" data-i18n="cta_browse">Browse Commercial Stock</button>
+        <button class="btn btn-amber" onclick="switchTab('post')" data-i18n="cta_post">Post Property Free (₹0)</button>
+        <button class="btn btn-ghost-light" onclick="switchTab('requirements')" data-i18n="cta_req">Post Buyer Requirement</button>
+      </div>
+      <div class="hero-stats" id="hero-stats"></div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-section">
+    <div class="container">
+
+      <!-- TAB 1: EXPLORE -->
+      <section id="tab-explore">
+        <div class="panel" style="margin-bottom:16px;">
+          <div class="filter-bar">
+            <div class="field field-search">
+              <label data-i18n="lbl_search">Search Corridor / ID / Spec</label>
+              <input id="f-search" class="input" type="text" placeholder="Red Hills, Bhiwandi, warehouse, PROP-1001..." oninput="renderExplore()" />
+            </div>
+            <div class="field">
+              <label data-i18n="lbl_hub">City / Hub</label>
+              <select id="f-city" class="select" onchange="renderExplore()"></select>
+            </div>
+            <div class="field">
+              <label data-i18n="lbl_type">Category</label>
+              <select id="f-type" class="select" onchange="renderExplore()">
+                <option value="ALL">All Categories</option>
+                <option value="Industrial Land">Industrial Land</option>
+                <option value="Warehouse / 3PL Shed">Warehouse / 3PL Shed</option>
+                <option value="Commercial Complex">Commercial Complex / Mandapam</option>
+                <option value="Office / IT Park">Office / IT Park</option>
+                <option value="Retail / Showroom">Retail / Showroom</option>
+                <option value="Highway / Fuel Plot">Highway / Fuel Plot</option>
+              </select>
+            </div>
+            <div class="field">
+              <label data-i18n="lbl_purpose">Purpose</label>
+              <select id="f-purpose" class="select" onchange="renderExplore()">
+                <option value="ALL">All</option>
+                <option value="Buy">Buy</option>
+                <option value="Sell">Sell</option>
+                <option value="Lease">Lease</option>
+                <option value="JD / JV">JD / JV</option>
+              </select>
+            </div>
+            <div class="field">
+              <label data-i18n="lbl_budget">Budget (₹ Cr)</label>
+              <select id="f-budget" class="select" onchange="renderExplore()">
+                <option value="ALL">Any Budget</option>
+                <option value="0-5">Under ₹5 Cr</option>
+                <option value="5-25">₹5 – ₹25 Cr</option>
+                <option value="25-75">₹25 – ₹75 Cr</option>
+                <option value="75-9999">₹75 Cr+</option>
+              </select>
+            </div>
+            <button class="btn btn-outline btn-sm btn-reset-col" style="height:38px;" onclick="resetFilters()" data-i18n="btn_reset">Reset</button>
+          </div>
+
+          <div class="alert alert-emerald" style="font-size:12px;">
+            <span>🛡️</span>
+            <span data-i18n="explore_notice">All listings use Blind Teaser IDs (e.g. PROP-1001). Owner phone numbers, survey numbers & direct seller info are strictly hidden. Pre-loaded entries marked "Sample" are demo listings for testing before launch.</span>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <h2 id="explore-heading">Live Commercial Listings</h2>
+            <div class="muted" id="explore-count">Loading listings...</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <button class="btn btn-outline btn-sm" id="btn-refresh-cloud" onclick="refreshPublicData(true)">↻ Refresh</button>
+            <div class="view-toggle">
+              <button id="vt-grid" class="active" onclick="setViewMode('grid')">Grid</button>
+              <button id="vt-table" onclick="setViewMode('table')">Table</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="explore-grid" class="grid-3"></div>
+        <div id="explore-table" class="table-wrap hidden"></div>
+      </section>
+
+      <!-- TAB 2: BUYER REQUIREMENTS DESK -->
+      <section id="tab-requirements" class="hidden">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="req_heading">Buyer Requirements Desk (Reverse Marketplace)</h2>
+            <div class="muted" data-i18n="req_sub">Anonymous corporate mandates — pitch matching stock exclusively via Vignesh R at ₹0 fee.</div>
+          </div>
+          <button class="btn btn-amber btn-sm" onclick="toggleReqForm()" id="btn-toggle-req" data-i18n="btn_post_req">+ Post Anonymous Requirement</button>
+        </div>
+
+        <div id="req-form-panel" class="panel hidden" style="margin-bottom:18px;">
+          <h3 style="margin:0 0 6px;font-size:16px;" data-i18n="req_form_title">Submit Corporate / Buyer Requirement (₹0 Free)</h3>
+          <div class="alert alert-amber" style="margin-bottom:14px;font-size:12px;">
+            <span>🚫</span>
+            <span data-i18n="firewall_rule">Anti-Bypass Active: Do NOT enter phone numbers, WhatsApp links, emails or "call me" in public fields. Put contact details ONLY in the Private Vault section below.</span>
+          </div>
+          <form id="req-form" onsubmit="submitRequirement(event)">
+            <div class="grid-2">
+              <div class="field">
+                <label>Headline / Requirement Title *</label>
+                <input id="rq-title" class="input" required placeholder="e.g. Need 60,000 sq.ft PEB Warehouse near Bhiwandi" oninput="checkFormFirewall('req')" />
+              </div>
+              <div class="field">
+                <label>Target City / Corridor *</label>
+                <input id="rq-city" class="input" required placeholder="e.g. Chennai / Tiruvallur NH-16" oninput="checkFormFirewall('req')" />
+              </div>
+              <div class="field">
+                <label>Category *</label>
+                <select id="rq-type" class="select">
+                  <option value="Industrial Land">Industrial Land</option>
+                  <option value="Warehouse / 3PL Shed">Warehouse / 3PL Shed</option>
+                  <option value="Commercial Complex">Commercial Complex</option>
+                  <option value="Office / IT Park">Office / IT Park</option>
+                  <option value="Retail / Showroom">Retail / Showroom</option>
+                  <option value="Highway / Fuel Plot">Highway / Fuel Plot</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Purpose *</label>
+                <select id="rq-purpose" class="select">
+                  <option value="Buy">Buy</option>
+                  <option value="Sell">Sell</option>
+                  <option value="Lease">Lease</option>
+                  <option value="JD / JV">JD / JV</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Budget (₹ Cr — indicative) *</label>
+                <input id="rq-budget" class="input" type="number" step="0.1" min="0.1" required placeholder="e.g. 15" />
+              </div>
+              <div class="field">
+                <label>Required Area (Text) *</label>
+                <input id="rq-area" class="input" required placeholder="e.g. 3 – 5 Acres / 50,000 sq.ft" oninput="checkFormFirewall('req')" />
+              </div>
+            </div>
+            <div class="field" style="margin-top:10px;">
+              <label>Public Technical Notes (No Contact Info) *</label>
+              <textarea id="rq-notes" class="textarea" required placeholder="Height, power load, dock count, frontage, zoning requirement..." oninput="checkFormFirewall('req')"></textarea>
+            </div>
+            <div id="req-firewall-msg" class="firewall-warn hidden"></div>
+
+            <div class="vault-box">
+              <h4>🔐 PRIVATE BUYER VAULT (Visible ONLY to Vignesh R in Admin Desk)</h4>
+              <div class="muted" style="font-size:11.5px;margin-bottom:10px;">Protected separately — never exposed on public cards or APIs.</div>
+              <div class="grid-3-sm">
+                <div class="field">
+                  <label>Buyer / Company Name *</label>
+                  <input id="rq-v-name" class="input" required placeholder="Full name or firm" />
+                </div>
+                <div class="field">
+                  <label>Private Mobile / WhatsApp *</label>
+                  <input id="rq-v-phone" class="input" required placeholder="Your private number" />
+                </div>
+                <div class="field">
+                  <label>Private Email</label>
+                  <input id="rq-v-email" class="input" type="email" placeholder="Optional email" />
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="submit" id="req-submit-btn" class="btn btn-primary">Submit to Pending Review (₹0)</button>
+              <button type="button" class="btn btn-outline" onclick="toggleReqForm()">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <div id="req-grid" class="grid-2"></div>
+      </section>
+
+      <!-- TAB 3: POST PROPERTY FREE -->
+      <section id="tab-post" class="hidden">
+        <div class="panel" style="max-width:860px;margin:0 auto;">
+          <div class="section-head" style="margin-bottom:8px;">
+            <div>
+              <h2 data-i18n="post_heading">Post Commercial Property — ₹0 Free Forever</h2>
+              <div class="muted" data-i18n="post_sub">Public card shows a Blind Teaser only. All buyer leads route exclusively to Vignesh R.</div>
+            </div>
+            <span class="tag tag-emerald">₹0 Platform Fee</span>
+          </div>
+
+          <div class="alert alert-amber" style="margin-bottom:14px;font-size:12px;">
+            <span>🛡️</span>
+            <span data-i18n="firewall_rule_prop">Privacy Firewall: Phone numbers, emails, website links, @handles and "call me" phrases are blocked in public fields (client + server checked). Enter owner details ONLY in the Private Vault box below. New submissions enter "Pending Review" until approved by Vignesh R.</span>
+          </div>
+
+          <form id="prop-form" onsubmit="submitProperty(event)">
+            <div class="grid-2">
+              <div class="field">
+                <label>Public Blind Teaser Title *</label>
+                <input id="p-title" class="input" required placeholder="e.g. 4.2 Acre Industrial Land near NH-16 Red Hills" oninput="checkFormFirewall('prop')" />
+              </div>
+              <div class="field">
+                <label>Category *</label>
+                <select id="p-type" class="select">
+                  <option value="Industrial Land">Industrial Land</option>
+                  <option value="Warehouse / 3PL Shed">Warehouse / 3PL Shed</option>
+                  <option value="Commercial Complex">Commercial Complex</option>
+                  <option value="Office / IT Park">Office / IT Park</option>
+                  <option value="Retail / Showroom">Retail / Showroom</option>
+                  <option value="Highway / Fuel Plot">Highway / Fuel Plot</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>City / Hub *</label>
+                <input id="p-city" class="input" required placeholder="e.g. Chennai" oninput="checkFormFirewall('prop')" />
+              </div>
+              <div class="field">
+                <label>State *</label>
+                <input id="p-state" class="input" required placeholder="e.g. Tamil Nadu" oninput="checkFormFirewall('prop')" />
+              </div>
+              <div class="field">
+                <label>Micro-Corridor (No exact plot/door no.) *</label>
+                <input id="p-corridor" class="input" required placeholder="e.g. Red Hills – GNT Road Belt" oninput="checkFormFirewall('prop')" />
+              </div>
+              <div class="field">
+                <label>Purpose *</label>
+                <select id="p-purpose" class="select">
+                  <option value="Buy">Buy</option>
+                  <option value="Sell">Sell</option>
+                  <option value="Lease">Lease</option>
+                  <option value="JD / JV">JD / JV</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Indicative Price / Value (₹ Crores) *</label>
+                <input id="p-price" class="input" type="number" step="0.05" min="0.05" required placeholder="e.g. 18.5" />
+              </div>
+              <div class="field">
+                <label>Area Label *</label>
+                <input id="p-area" class="input" required placeholder="e.g. 4.2 Acres / 85,000 sq.ft" oninput="checkFormFirewall('prop')" />
+              </div>
+            </div>
+            <div class="field" style="margin-top:10px;">
+              <label>Public Key Specs & Connectivity (Comma separated)</label>
+              <input id="p-specs" class="input" placeholder="e.g. 60ft Road, Clear Title, Industrial Zone, HT Power Ready" oninput="checkFormFirewall('prop')" />
+            </div>
+            <div class="field" style="margin-top:10px;">
+              <label>Public Blind Teaser Summary (No Contact Info) *</label>
+              <textarea id="p-desc" class="textarea" required placeholder="Describe road frontage, zoning, approvals, ideal buyers (3PL, OEM, corporate complex)..." oninput="checkFormFirewall('prop')"></textarea>
+            </div>
+            <div id="prop-firewall-msg" class="firewall-warn hidden"></div>
+
+            <div class="vault-box">
+              <h4>🔐 PRIVATE OWNER / MANDATE VAULT (Hidden from Public — Vignesh R Only)</h4>
+              <div class="muted" style="font-size:11.5px;margin-bottom:10px;">Stored inside protected Vault table only. Buyers do not receive these details.</div>
+              <div class="grid-2">
+                <div class="field">
+                  <label>Owner / Contact Person Name *</label>
+                  <input id="p-v-name" class="input" required placeholder="Full name" />
+                </div>
+                <div class="field">
+                  <label>Owner Mobile / WhatsApp *</label>
+                  <input id="p-v-phone" class="input" required placeholder="Private mobile number" />
+                </div>
+                <div class="field">
+                  <label>Owner Email</label>
+                  <input id="p-v-email" class="input" type="email" placeholder="Optional email" />
+                </div>
+                <div class="field">
+                  <label>Exact Address / Survey No. (Private)</label>
+                  <input id="p-v-addr" class="input" placeholder="Used only for Vignesh R verification" />
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top:16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <button type="submit" id="prop-submit-btn" class="btn btn-primary">Submit Property for Admin Review (₹0)</button>
+              <span class="muted" style="font-size:12px;">Zero platform fee • Direct contact strictly blocked</span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- TAB 4: COMMERCIAL TOOLS & PITCH HUB -->
+      <section id="tab-tools" class="hidden">
+        <div class="sub-tabs">
+          <button class="sub-tab active" data-tool="land" onclick="switchTool('land')">📐 Land Converter</button>
+          <button class="sub-tab" data-tool="yield" onclick="switchTool('yield')">📈 Rental Yield / Cap Rate</button>
+          <button class="sub-tab" data-tool="emi" onclick="switchTool('emi')">🏦 LRD / Loan EMI</button>
+          <button class="sub-tab" data-tool="pitch" onclick="switchTool('pitch')">📢 Outreach Pitch Hub</button>
+        </div>
+
+        <div id="tool-land" class="panel">
+          <h3 style="margin:0 0 6px;">Pan-India Commercial Land Unit Converter</h3>
+          <p class="muted" style="margin:0 0 14px;">Includes Tamil Nadu Ground/Cent, Maharashtra/Karnataka Guntha, Acre, Hectare & editable regional Bigha.</p>
+          <div class="grid-3">
+            <div class="field"><label>Input Value</label><input id="lc-val" class="input" type="number" step="any" value="1" oninput="calcLand()" /></div>
+            <div class="field"><label>Unit</label>
+              <select id="lc-unit" class="select" onchange="calcLand()">
+                <option value="sqft">Sq. Ft (sq.ft.)</option>
+                <option value="sqm">Sq. Meters (sq.m.)</option>
+                <option value="ground">Ground (TN • 2,400 sq.ft.)</option>
+                <option value="cent">Cent (TN/KL • 435.6 sq.ft.)</option>
+                <option value="guntha">Guntha (MH/KA • 1,089 sq.ft.)</option>
+                <option value="acre" selected>Acre (43,560 sq.ft.)</option>
+                <option value="hectare">Hectare (107,639 sq.ft.)</option>
+                <option value="bigha">Bigha (Custom override)</option>
+              </select>
+            </div>
+            <div class="field"><label>Custom 1 Bigha = (sq.ft.)</label><input id="lc-bigha" class="input" type="number" value="27000" oninput="calcLand()" /></div>
+          </div>
+          <div id="lc-out" class="converter-grid"></div>
+        </div>
+
+        <div id="tool-yield" class="panel hidden">
+          <h3 style="margin:0 0 6px;">Commercial Rental Yield & Cap Rate Calculator</h3>
+          <p class="muted" style="margin:0 0 14px;">Indicative pre-tax investment return estimate for warehouses, retail & commercial complexes.</p>
+          <div class="grid-3">
+            <div class="field"><label>Property Value (₹ Crores)</label><input id="yc-val" class="input" type="number" step="0.1" value="35" oninput="calcYield()" /></div>
+            <div class="field"><label>Monthly Gross Rent (₹ Lakhs)</label><input id="yc-rent" class="input" type="number" step="0.1" value="28" oninput="calcYield()" /></div>
+            <div class="field"><label>Annual Expenses / Tax / Maint. (₹ Lakhs)</label><input id="yc-exp" class="input" type="number" step="0.1" value="24" oninput="calcYield()" /></div>
+          </div>
+          <div id="yc-out" class="converter-grid"></div>
+        </div>
+
+        <div id="tool-emi" class="panel hidden">
+          <h3 style="margin:0 0 6px;">Commercial Loan / LRD EMI Estimator</h3>
+          <p class="muted" style="margin:0 0 14px;">Indicative reducing-balance EMI schedule for commercial buyouts or Lease Rental Discounting.</p>
+          <div class="grid-3">
+            <div class="field"><label>Loan Amount (₹ Crores)</label><input id="em-amt" class="input" type="number" step="0.1" value="15" oninput="calcEMI()" /></div>
+            <div class="field"><label>Annual Interest Rate (%)</label><input id="em-rate" class="input" type="number" step="0.1" value="9.5" oninput="calcEMI()" /></div>
+            <div class="field"><label>Tenure (Years)</label><input id="em-yrs" class="input" type="number" min="1" max="30" value="10" oninput="calcEMI()" /></div>
+          </div>
+          <div class="emi-flex">
+            <svg id="emi-svg" width="160" height="160" viewBox="0 0 160 160"></svg>
+            <div id="emi-stats" style="flex:1;min-width:240px;"></div>
+          </div>
+        </div>
+
+        <div id="tool-pitch" class="panel hidden">
+          <h3 style="margin:0 0 6px;">Exclusive Outreach Pitch Generator (IPC / LinkedIn / WhatsApp)</h3>
+          <p class="muted" style="margin:0 0 14px;">Generates Blind Teaser pitches strictly routed to <strong id="pitch-med-name">Vignesh R</strong> — zero seller phone numbers leaked.</p>
+          <div class="grid-2" style="margin-bottom:12px;">
+            <div class="field"><label>Select Live Property</label><select id="pg-prop" class="select" onchange="generatePitch()"></select></div>
+            <div class="field"><label>Pitch Format</label>
+              <select id="pg-fmt" class="select" onchange="generatePitch()">
+                <option value="whatsapp">WhatsApp Broadcast Teaser</option>
+                <option value="linkedin">LinkedIn Corporate Post</option>
+                <option value="ipc">IPC Desk Email Pitch (JLL / CBRE / Knight Frank)</option>
+              </select>
+            </div>
+          </div>
+          <div id="pg-out" class="pitch-out"></div>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" onclick="copyText(document.getElementById('pg-out').textContent, 'Pitch copied!')">📋 Copy Pitch</button>
+            <button class="btn btn-outline btn-sm" onclick="sharePitchWhatsApp()">💬 Open WhatsApp Share</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: SAVED -->
+      <section id="tab-saved" class="hidden">
+        <div class="section-head">
+          <div>
+            <h2>Saved Shortlist</h2>
+            <div class="muted">Compare bookmarked commercial properties on your device and request a joint briefing with Vignesh R.</div>
+          </div>
+        </div>
+        <div id="saved-grid" class="grid-3"></div>
+      </section>
+
+      <!-- TAB 6: ADMIN DESK (Supabase Auth in Live Mode, Demo Notice otherwise) -->
+      <section id="tab-admin" class="hidden">
+        <div id="admin-lock" class="panel" style="max-width:460px;margin:24px auto;"></div>
+
+        <div id="admin-panel" class="hidden">
+          <div class="section-head">
+            <div>
+              <h2><span id="ad-head-name">Vignesh R</span> — Mediator Control Desk</h2>
+              <div class="muted" id="ad-mode-sub">Connected</div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn btn-outline btn-sm" id="ad-sync-btn" onclick="refreshAdminData(true)">↻ Sync</button>
+              <button class="btn btn-outline btn-sm" onclick="signOutAdmin()">🔒 Sign Out</button>
+            </div>
+          </div>
+
+          <div class="sub-tabs">
+            <button class="sub-tab active" data-atab="inbox" onclick="switchAdminTab('inbox')">📥 Private Inbox <span id="at-inbox-cnt"></span></button>
+            <button class="sub-tab" data-atab="vault" onclick="switchAdminTab('vault')">🛡️ Vault & Approvals <span id="at-pend-cnt"></span></button>
+            <button class="sub-tab" data-atab="matcher" onclick="switchAdminTab('matcher')">⚡ Smart Matcher</button>
+            <button class="sub-tab" data-atab="settings" onclick="switchAdminTab('settings')">⚙️ Contact Settings & Data</button>
+          </div>
+
+          <div id="ad-inbox"></div>
+          <div id="ad-vault" class="hidden"></div>
+          <div id="ad-matcher" class="hidden"></div>
+          <div id="ad-settings" class="hidden"></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h4>PropInd Commercial (NilamHub Pan-India)</h4>
+        <p style="margin:0 0 8px;">₹0 Free B2B commercial property marketplace connecting landowners, developers, corporate occupiers & 3PL operators across India — strictly mediated through a single-point desk.</p>
+        <p style="margin:0;font-size:11.5px;color:#64748b;">Disclaimer: Listings shown with a "Sample" badge are demonstration records. Verify title, EC, zoning & RERA compliance independently prior to any transaction.</p>
+      </div>
+      <div>
+        <h4>Core Platform Rules</h4>
+        <p style="margin:0;">✓ ₹0 Platform & Listing Fees<br>✓ Blind Teaser Privacy Shield<br>✓ Anti-Bypass Contact Blocker<br>✓ Direct Buyer–Seller Contact Blocked</p>
+      </div>
+      <div>
+        <h4>Exclusive Mediator Desk</h4>
+        <p style="margin:0 0 8px;"><strong id="ft-med-name" style="color:#fff;">Vignesh R</strong><br><span id="ft-med-city">Chennai / Tiruvallur • Pan-India Desk</span></p>
+        <button class="btn btn-primary btn-sm" onclick="openContactModal({type:'Footer Inquiry'})">Message Exclusively</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav class="mobile-nav" aria-label="Mobile Navigation">
+    <button class="mob-btn active" data-tab="explore" onclick="switchTab('explore')"><span class="mob-ico">🏢</span><span>Explore</span></button>
+    <button class="mob-btn" data-tab="requirements" onclick="switchTab('requirements')"><span class="mob-ico">📋</span><span>Reqs</span></button>
+    <button class="mob-btn" data-tab="post" onclick="switchTab('post')"><span class="mob-ico">➕</span><span>Post ₹0</span></button>
+    <button class="mob-btn" data-tab="tools" onclick="switchTab('tools')"><span class="mob-ico">🧮</span><span>Tools</span></button>
+    <button class="mob-btn" data-tab="admin" onclick="switchTab('admin')"><span class="mob-ico">🔐</span><span>Admin</span></button>
+  </nav>
+
+  <div id="modal-root" class="hidden"></div>
+  <div id="toast-root" class="hidden"></div>
+
+  <!-- External Config + Official Supabase JS v2 -->
+  <script src="./supabase-config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var LOCAL_STORE_KEY = 'propind_exclusive_v3_demo';
+      var SAVED_KEY = 'propind_saved_ids_v1';
+
+      /* ---------------- SUPABASE INIT ---------------- */
+      var cfg = window.PROPIND_CONFIG || {};
+      var cfgUrl = String(cfg.SUPABASE_URL || '').trim();
+      var cfgKey = String(cfg.SUPABASE_ANON_KEY || '').trim();
+      var cfgEmailHint = String(cfg.ADMIN_EMAIL || '').trim();
+      var hasConfig = cfgUrl.indexOf('https://') === 0
+        && cfgUrl.indexOf('YOUR_SUPABASE_URL') === -1
+        && cfgKey.length > 20
+        && cfgKey.indexOf('YOUR_SUPABASE_ANON_KEY') === -1;
+
+      var sb = null;
+      var CLOUD_MODE = false;
+      if (hasConfig && window.supabase && typeof window.supabase.createClient === 'function') {
+        try {
+          sb = window.supabase.createClient(cfgUrl, cfgKey);
+          CLOUD_MODE = true;
+        } catch (err) {
+          console.error('Supabase init error:', err);
+        }
+      }
+
+      /* ---------------- I18N (EN / TA) ---------------- */
+      var I18N = {
+        en: {
+          strip_free: '₹0 Platform Fees • 100% Free to Use',
+          strip_firewall: 'Zero Direct Buyer–Seller Contact',
+          strip_exclusive: 'Exclusive Desk:',
+          brand_sub: 'NilamHub Pan-India • ₹0 Fee Desk',
+          nav_explore: 'Explore', nav_req: 'Requirements', nav_post: 'Post Free',
+          nav_tools: 'Tools & Pitch', nav_saved: 'Saved', nav_admin: 'Admin',
+          btn_contact_desk: 'Contact',
+          hb_free: '100% Free • ₹0 Listing & Search Fee',
+          hb_firewall: 'Blind Teaser Firewall',
+          hb_india: 'Pan-India B2B & Commercial',
+          hero_title: 'Pan-India Commercial & Industrial Property Desk',
+          hero_desc: 'Industrial land, 3PL warehouses, commercial complexes, IT parks & retail corridors across India. Zero platform fees, zero direct buyer–seller phone leaks — every inquiry, site visit & NCNDA routes exclusively through Vignesh R.',
+          cta_browse: 'Browse Commercial Stock', cta_post: 'Post Property Free (₹0)', cta_req: 'Post Buyer Requirement',
+          lbl_search: 'Search Corridor / ID / Spec', lbl_hub: 'City / Hub', lbl_type: 'Category',
+          lbl_purpose: 'Purpose', lbl_budget: 'Budget (₹ Cr)', btn_reset: 'Reset',
+          explore_notice: 'All listings use Blind Teaser IDs (e.g. PROP-1001). Owner phone numbers, survey numbers & direct seller info are strictly hidden. Pre-loaded entries marked "Sample" are demo listings for testing before launch.',
+          req_heading: 'Buyer Requirements Desk (Reverse Marketplace)',
+          req_sub: 'Anonymous corporate mandates — pitch matching stock exclusively via Vignesh R at ₹0 fee.',
+          btn_post_req: '+ Post Anonymous Requirement',
+          req_form_title: 'Submit Corporate / Buyer Requirement (₹0 Free)',
+          firewall_rule: 'Anti-Bypass Active: Do NOT enter phone numbers, WhatsApp links, emails or "call me" in public fields. Put contact details ONLY in the Private Vault section below.',
+          post_heading: 'Post Commercial Property — ₹0 Free Forever',
+          post_sub: 'Public card shows a Blind Teaser only. All buyer leads route exclusively to Vignesh R.',
+          firewall_rule_prop: 'Privacy Firewall: Phone numbers, emails, website links, @handles and "call me" phrases are blocked in public fields. Enter owner details ONLY in the Private Vault box below. New submissions enter "Pending Review" until approved by Vignesh R.'
+        },
+        ta: {
+          strip_free: '₹0 பிளாட்ஃபார்ம் கட்டணம் • 100% இலவசம்',
+          strip_firewall: 'வாங்குபவர்–விற்பனையாளர் நேரடி தொடர்பு இல்லை',
+          strip_exclusive: 'தனிப்பட்ட மையம்:',
+          brand_sub: 'நிலம்Hub Pan-India • ₹0 கட்டணம்',
+          nav_explore: 'தேடல்', nav_req: 'தேவைகள்', nav_post: 'இலவச பதிவு',
+          nav_tools: 'கருவிகள்', nav_saved: 'சேமித்தவை', nav_admin: 'அட்மின்',
+          btn_contact_desk: 'தொடர்பு',
+          hb_free: '100% இலவசம் • ₹0 கட்டணம்',
+          hb_firewall: 'பிளைண்ட் டீசர் பாதுகாப்பு',
+          hb_india: 'இந்தியா முழுவதும் வணிகம்',
+          hero_title: 'இந்தியா முழுவதுமான வணிக & தொழிற்சாலை சொத்து மையம்',
+          hero_desc: 'தொழில்துறை நிலம், 3PL கிடங்குகள், வணிக வளாகங்கள், மண்டபங்கள் & அலுவலக பூங்காக்கள். எந்த பிளாட்ஃபார்ம் கட்டணமும் இல்லை, நேரடி எண் பகிர்வு இல்லை — அனைத்து விசாரணைகளும் Vignesh R வழியாக மட்டுமே நடைபெறும்.',
+          cta_browse: 'சொத்துக்களைப் பாருங்கள்', cta_post: 'சொத்தை இலவசமாக பதிவிட (₹0)', cta_req: 'தேவையைப் பதிவிடவும்',
+          lbl_search: 'இடம் / ID / வசதி தேடல்', lbl_hub: 'நகரம்', lbl_type: 'வகை',
+          lbl_purpose: 'நோக்கம்', lbl_budget: 'பட்ஜெட் (₹ கோடி)', btn_reset: 'மீட்டமை',
+          explore_notice: 'அனைத்து சொத்துக்களும் பிளைண்ட் டீசர் ID (உதா: PROP-1001) உடன் மட்டுமே காட்டப்படும். உரிமையாளர் தொலைபேசி எண்கள் மற்றும் சர்வே எண்கள் மறைக்கப்பட்டிருக்கும். "Sample" குறிச்சொல் கொண்டவை சோதனைக்கான மாதிரி பதிவுகள்.',
+          req_heading: 'வாங்குபவர் தேவைப் பலகை (Reverse Marketplace)',
+          req_sub: 'அடையாளம் மறைக்கப்பட்ட நிறுவன தேவைகள் — பொருத்தமான சொத்துக்களை Vignesh R வழியாக மட்டுமே பகிரவும்.',
+          btn_post_req: '+ புதிய தேவையை பதிவிடவும்',
+          req_form_title: 'வாங்குபவர் தேவையை பதிவிடவும் (₹0 இலவசம்)',
+          firewall_rule: 'நேரடி தொடர்பு தடுப்பு: பொதுப் பகுதியில் தொலைபேசி எண், மின்னஞ்சல் அல்லது "call me" பதிவிட வேண்டாம். தனிப்பட்ட விவரங்களை கீழே உள்ள Private Vault பெட்டியில் மட்டுமே இடவும்.',
+          post_heading: 'வணிக சொத்தை பதிவிடவும் — ₹0 இலவசம்',
+          post_sub: 'பொதுப் பக்கத்தில் பிளைண்ட் டீசர் மட்டுமே தோன்றும். அனைத்து விசாரணைகளும் Vignesh R வழியாக மட்டுமே வரும்.',
+          firewall_rule_prop: 'தனியுரிமை பாதுகாப்பு: பொதுப் பகுதியில் தொலைபேசி எண், மின்னஞ்சல், இணைய இணைப்பு பதிவிட முடியாது. உரிமையாளர் விவரங்களை Private Vault பெட்டியில் மட்டுமே இடவும். புதிய பதிவுகள் அட்மின் ஒப்புதலுக்குப் பிறகே வெளியிடப்படும்.'
+        }
+      };
+
+      /* ---------------- SAMPLE SEED RECORDS ---------------- */
+      function sampleProperties() {
+        return [
+          { id:'PROP-1001', status:'live', isSample:true, title:'5.5 Acre Industrial & Logistics Land — NH-16 Red Hills Belt', type:'Industrial Land', city:'Chennai', state:'Tamil Nadu', corridor:'Red Hills – GNT Road Corridor', purpose:'Buy', priceCr:24.5, area:'5.5 Acres', specs:['NH-16 Frontage','Industrial Zone','Clear Title','HT Power Adjacent'], desc:'Contiguous flat parcel ideal for 3PL warehouse, EV hub or manufacturing unit. 28 km to Chennai Port, 12 km to ORR.', docs:'Patta, Chitta, 30-Yr EC Verified (Blind Teaser)' },
+          { id:'PROP-1002', status:'live', isSample:true, title:'Commercial Mandapam & Retail Complex — G+3 Running Asset', type:'Commercial Complex', city:'Chennai', state:'Tamil Nadu', corridor:'North-West Chennai Arterial Road', purpose:'Buy', priceCr:35.0, area:'42,000 sq.ft Built-up', specs:['80ft Road','Basement Parking','LRD Potential','Power Backup'], desc:'Fully built multi-purpose banquet hall and commercial frontage complex suited for investors, hospital conversion or retail anchor.', docs:'CMDA Approved Plan (Teaser Summary)' },
+          { id:'PROP-1003', status:'live', isSample:true, title:'1.2 Lakh sq.ft Grade-A PEB Warehouse — Oragadam Auto Hub', type:'Warehouse / 3PL Shed', city:'Chennai', state:'Tamil Nadu', corridor:'Oragadam Industrial Corridor', purpose:'Lease', priceCr:2.9, area:'1,20,000 sq.ft', specs:['12m Clear Height','FM2 Flooring','14 Dock Levellers','Fire NOC'], desc:'Plug-and-play logistics shed designed for automotive OEMs, e-commerce fulfillment and cold-chain expansion. Rent indicative ₹2.9 Cr/yr equivalent.', docs:'Industrial NOC & Fire Approval' },
+          { id:'PROP-1004', status:'live', isSample:true, title:'8.0 Acre Highway Plot — Fuel Station / Truck Plaza Ready', type:'Highway / Fuel Plot', city:'Chennai', state:'Tamil Nadu', corridor:'Sriperumbudur – NH-48 Belt', purpose:'Buy', priceCr:32.0, area:'8.0 Acres', specs:['160ft Frontage','NH-48 Direct Access','EV Charging Ready','Corner Exposure'], desc:'High-traffic highway parcel suited for flagship EV/fuel retail plaza, wayside amenities or transit logistics yard.', docs:'DTCP Survey Summary Ready' },
+          { id:'PROP-1005', status:'live', isSample:true, title:'95,000 sq.ft Built-to-Suit Shed — Hoskote Logistics Belt', type:'Warehouse / 3PL Shed', city:'Bengaluru', state:'Karnataka', corridor:'Hoskote – NH-75 Industrial Belt', purpose:'Lease', priceCr:2.6, area:'95,000 sq.ft', specs:['11m Eave Height','Sprinkler System','10 Loading Bays','24x7 Security'], desc:'East Bengaluru distribution facility serving Kolar, Whitefield & airport cargo corridor. Indicative annual lease ₹2.6 Cr.', docs:'KIADB / Plan Approval Summary' },
+          { id:'PROP-1006', status:'live', isSample:true, title:'2.4 Acre Data Centre / IT Land — Whitefield Periphery', type:'Office / IT Park', city:'Bengaluru', state:'Karnataka', corridor:'East Bengaluru Tech Corridor', purpose:'JD / JV', priceCr:68.0, area:'2.4 Acres', specs:['Fiber Dual-Path','High FSI Zone','66kV Substation Nearby','100ft Approach'], desc:'Joint Development or outright corporate buyout parcel suitable for Tier-3 Data Centre or Grade-A office tower.', docs:'Title Summary Under NDA' },
+          { id:'PROP-1007', status:'live', isSample:true, title:'1.8 Lakh sq.ft Active 3PL Park — Bhiwandi Hub', type:'Warehouse / 3PL Shed', city:'Mumbai', state:'Maharashtra', corridor:'Bhiwandi – Padgha Logistics Zone', purpose:'Buy', priceCr:82.0, area:'1,80,000 sq.ft', specs:['Pre-Leased Option','12m Height','22 Docks','VDF Flooring'], desc:'Institutional-grade logistics park near Samruddhi Mahamarg spur with multi-tenant income upside.', docs:'MMRDA Zone Summary' },
+          { id:'PROP-1008', status:'live', isSample:true, title:'4.0 Acre MIDC Chemical / Engineering Plot — Taloja', type:'Industrial Land', city:'Mumbai', state:'Maharashtra', corridor:'Navi Mumbai – Taloja MIDC', purpose:'Buy', priceCr:44.0, area:'4.0 Acres', specs:['MIDC Leasehold','CETP Connected','Heavy Power Zone','JNPT 28 km'], desc:'Rare larger contiguous plot inside established MIDC estate suited for pharma API, precision manufacturing or export warehouse.', docs:'MIDC Transfer Readiness' },
+          { id:'PROP-1009', status:'live', isSample:true, title:'65,000 sq.ft Engineering Plant — Chakan Phase-II', type:'Industrial Land', city:'Pune', state:'Maharashtra', corridor:'Chakan Auto Cluster', purpose:'Buy', priceCr:39.0, area:'3.0 Acres / 65k sq.ft', specs:['2 EOT Cranes','1,200 kVA Power','Office Mezzanine','Wide Gate'], desc:'Running-condition heavy manufacturing facility ready for immediate machinery move-in by auto/EV component makers.', docs:'MIDC Occupancy Summary' },
+          { id:'PROP-1010', status:'live', isSample:true, title:'18,500 sq.ft High-Street Flagship Showroom — Gurugram', type:'Retail / Showroom', city:'Delhi NCR', state:'Haryana', corridor:'Golf Course Extension Belt', purpose:'Lease', priceCr:3.8, area:'18,500 sq.ft', specs:['Glass Frontage','Ground + First','Valet Bay','Metro 3 km'], desc:'Corner corporate retail box ideal for luxury auto showroom, consumer electronics flagship or multi-specialty diagnostic hub.', docs:'OC Received (Teaser)' },
+          { id:'PROP-1011', status:'live', isSample:true, title:'12.0 Acre Greenfield Industrial Park — Bhiwadi Belt', type:'Industrial Land', city:'Delhi NCR', state:'Rajasthan', corridor:'Bhiwadi – DMIC Influence Zone', purpose:'Buy', priceCr:52.0, area:'12.0 Acres', specs:['Boundary Walled','60ft Internal Road','RIICO Adjacent','Water Bore Ready'], desc:'Bulk land parcel for industrial plotting, packaging park or warehousing REIT aggregation near KMP Expressway.', docs:'Conversion Order Summary' },
+          { id:'PROP-1012', status:'live', isSample:true, title:'3.6 Acre Airport-Side Logistics Plot — Shamshabad', type:'Highway / Fuel Plot', city:'Hyderabad', state:'Telangana', corridor:'ORR Exit – Shamshabad Cargo Belt', purpose:'Buy', priceCr:46.0, area:'3.6 Acres', specs:['RGIA 12 min','ORR Connectivity','Cold-Chain Fit','Square Plot'], desc:'Prime cargo-adjacent land suited for aviation logistics, hotel/hospitality pad or flagship highway retail.', docs:'HMDA Zone Teaser' },
+          { id:'PROP-1013', status:'live', isSample:true, title:'6.5 Acre EV / Engineering Land — Sanand Auto Zone', type:'Industrial Land', city:'Ahmedabad', state:'Gujarat', corridor:'Sanand – Viramgam Highway', purpose:'Buy', priceCr:19.5, area:'6.5 Acres', specs:['GIDC Nearby','NA Ready','Flat Terrain','4-Lane Access'], desc:'Cost-competitive West India manufacturing parcel in Gujarat high-growth EV and semiconductor supply-chain corridor.', docs:'NA Land Summary' },
+          { id:'PROP-1014', status:'live', isSample:true, title:'72,000 sq.ft Eastern Distribution Hub — Dankuni', type:'Warehouse / 3PL Shed', city:'Kolkata', state:'West Bengal', corridor:'Dankuni – NH-19 Freight Corridor', purpose:'Lease', priceCr:1.4, area:'72,000 sq.ft', specs:['10.5m Height','Truck Turning Apron','Fire Hydrants','NH-19 1 km'], desc:'Gateway distribution shed serving East & North-East India FMCG networks. Indicative annual lease ₹1.4 Cr.', docs:'Panchayat & Fire Summary' }
+        ];
+      }
+      function sampleRequirements() {
+        return [
+          { id:'REQ-2001', status:'live', isSample:true, title:'Need 50,000–80,000 sq.ft Cold-Chain / 3PL Shed', city:'Chennai / Tiruvallur', type:'Warehouse / 3PL Shed', purpose:'Lease', budgetCr:3.0, area:'60,000+ sq.ft', notes:'FM2 flooring, minimum 10m clear height, 8 docks, within 15 km of NH-16 or ORR. Immediate possession.' },
+          { id:'REQ-2002', status:'live', isSample:true, title:'Mandapam / Commercial Building Buyout (Income Asset)', city:'Chennai / Coimbatore', type:'Commercial Complex', purpose:'Buy', budgetCr:40.0, area:'25,000 – 50,000 sq.ft', notes:'Prefer main road frontage with parking for 40+ cars. Open to LRD/distress deals or outright sale.' },
+          { id:'REQ-2003', status:'live', isSample:true, title:'3–5 Acres Heavy Industrial Land for EV Components', city:'Pune / Chakan / Sanand', type:'Industrial Land', purpose:'Buy', budgetCr:35.0, area:'3 – 5 Acres', notes:'Minimum 500 kVA power feasibility, wide trailer turning radius, clear title with industrial zoning.' },
+          { id:'REQ-2004', status:'live', isSample:true, title:'Highway Corner Plot for Fuel + EV Charging Plaza', city:'Tamil Nadu / NH-48 / NH-16', type:'Highway / Fuel Plot', purpose:'Buy', budgetCr:18.0, area:'1.5 – 4 Acres', notes:'Min 120ft highway frontage, non-curve straight stretch preferred, clear non-litigation EC.' },
+          { id:'REQ-2005', status:'live', isSample:true, title:'Pre-Leased Grade-A Warehouse Portfolio (Yield 8%+)', city:'Mumbai / Bengaluru / NCR', type:'Warehouse / 3PL Shed', purpose:'Buy', budgetCr:90.0, area:'1.5 – 3 Lakh sq.ft', notes:'Long-tenure blue-chip 3PL/FMCG tenant with 3-year lock-in remaining.' },
+          { id:'REQ-2006', status:'live', isSample:true, title:'15,000 sq.ft Ground+1 High-Street Showroom', city:'Hyderabad / Bengaluru', type:'Retail / Showroom', purpose:'Lease', budgetCr:3.5, area:'15,000 sq.ft', notes:'Dedicated customer parking, high footfall arterial road, clear OC & commercial fire clearance.' }
+        ];
+      }
+
+      /* ---------------- MAPPERS ---------------- */
+      function mapPropFromDb(row) {
+        return {
+          id: row.id, status: row.status, isSample: !!row.is_sample,
+          title: row.title, type: row.type, city: row.city, state: row.state,
+          corridor: row.corridor, purpose: row.purpose, priceCr: Number(row.price_cr),
+          area: row.area, specs: Array.isArray(row.specs) ? row.specs : [],
+          desc: row.description, docs: row.docs_summary, createdAt: row.created_at
+        };
+      }
+      function mapReqFromDb(row) {
+        return {
+          id: row.id, status: row.status, isSample: !!row.is_sample,
+          title: row.title, city: row.city, type: row.type, purpose: row.purpose,
+          budgetCr: Number(row.budget_cr), area: row.area, notes: row.notes, createdAt: row.created_at
+        };
+      }
+      function mapInboxFromDb(row) {
+        return {
+          dbId: row.id, ticket: row.ticket,
+          ts: row.created_at ? new Date(row.created_at).toLocaleString('en-IN') : '',
+          refId: row.ref_id, type: row.inquiry_type, name: row.sender_name,
+          role: row.sender_role, phone: row.phone, email: row.email || '',
+          message: row.message, status: row.status
+        };
+      }
+
+      /* ---------------- APP STATE ---------------- */
+      var state = {
+        lang: 'en',
+        settings: {
+          mediatorName: 'Vignesh R',
+          phone: '', whatsapp: '', email: '',
+          baseCity: 'Chennai / Tiruvallur • Pan-India Desk',
+          adminPin: '2026'
+        },
+        saved: loadSavedIds(),
+        properties: [],
+        requirements: [],
+        inbox: [],
+        vault: {}
+      };
+      var currentTab = 'explore';
+      var currentTool = 'land';
+      var currentAdminTab = 'inbox';
+      var viewMode = 'grid';
+      var adminUnlocked = false;
+      var adminUserEmail = '';
+
+      function loadSavedIds() {
+        try {
+          var arr = JSON.parse(localStorage.getItem(SAVED_KEY) || '[]');
+          return Array.isArray(arr) ? arr : [];
+        } catch (e) { return []; }
+      }
+      function persistSavedIds() {
+        try { localStorage.setItem(SAVED_KEY, JSON.stringify(state.saved)); } catch (e) {}
+        updateBadges();
+      }
+      function loadLocalDemoState() {
+        try {
+          var raw = localStorage.getItem(LOCAL_STORE_KEY);
+          if (raw) {
+            var p = JSON.parse(raw);
+            if (p && Array.isArray(p.properties) && p.settings) {
+              state.lang = p.lang || 'en';
+              state.settings = p.settings;
+              state.properties = p.properties;
+              state.requirements = p.requirements || [];
+              state.inbox = p.inbox || [];
+              state.vault = p.vault || {};
+              return;
+            }
+          }
+        } catch (e) {}
+        state.properties = sampleProperties();
+        state.requirements = sampleRequirements();
+        state.inbox = [];
+        state.vault = {};
+      }
+      function saveLocalDemoState() {
+        if (CLOUD_MODE) return;
+        try {
+          localStorage.setItem(LOCAL_STORE_KEY, JSON.stringify({
+            lang: state.lang, settings: state.settings,
+            properties: state.properties, requirements: state.requirements,
+            inbox: state.inbox, vault: state.vault
+          }));
+        } catch (e) {}
+        updateBadges();
+      }
+
+      /* ---------------- CLOUD DATA LOADERS ---------------- */
+      window.refreshPublicData = async function (showToast) {
+        if (!CLOUD_MODE) {
+          populateCityFilter(); renderExplore(); renderRequirements(); renderHeroStats();
+          if (showToast) toast('Local demo data refreshed');
+          return;
+        }
+        try {
+          var [pRes, rRes, sRes] = await Promise.all([
+            sb.from('properties_public').select('*').eq('status', 'live').order('created_at', { ascending: false }),
+            sb.from('requirements_public').select('*').eq('status', 'live').order('created_at', { ascending: false }),
+            sb.from('desk_settings').select('*').eq('id', 1).maybeSingle()
+          ]);
+          if (pRes.error) throw pRes.error;
+          if (rRes.error) throw rRes.error;
+          var liveProps = (pRes.data || []).map(mapPropFromDb);
+          var liveReqs = (rRes.data || []).map(mapReqFromDb);
+
+          if (adminUnlocked) {
+            // Preserve pending rows loaded for admin
+            var pendP = state.properties.filter(function (x) { return x.status === 'pending'; });
+            var pendR = state.requirements.filter(function (x) { return x.status === 'pending'; });
+            state.properties = pendP.concat(liveProps);
+            state.requirements = pendR.concat(liveReqs);
+          } else {
+            state.properties = liveProps;
+            state.requirements = liveReqs;
+          }
+          if (sRes.data) {
+            state.settings.mediatorName = sRes.data.mediator_name || 'Vignesh R';
+            state.settings.phone = sRes.data.phone || '';
+            state.settings.whatsapp = sRes.data.whatsapp || '';
+            state.settings.email = sRes.data.email || '';
+            state.settings.baseCity = sRes.data.base_city || 'Chennai / Tiruvallur • Pan-India Desk';
+          }
+          syncBranding();
+          renderHeroStats();
+          populateCityFilter();
+          renderExplore();
+          renderRequirements();
+          if (currentTab === 'saved') renderSaved();
+          if (currentTab === 'tools' && currentTool === 'pitch') { populatePitchDropdown(); generatePitch(); }
+          if (showToast) toast('Synced live from Supabase!');
+        } catch (err) {
+          console.error(err);
+          toast('Could not load live listings: ' + (err.message || 'Check Supabase schema/URL'));
+        }
+      };
+
+      window.refreshAdminData = async function (showToast) {
+        if (!CLOUD_MODE) { renderAdminView(); return; }
+        if (!adminUnlocked) return;
+        try {
+          var [pRes, rRes, vRes, iRes, sRes] = await Promise.all([
+            sb.from('properties_public').select('*').order('created_at', { ascending: false }),
+            sb.from('requirements_public').select('*').order('created_at', { ascending: false }),
+            sb.from('private_vault').select('*'),
+            sb.from('admin_inbox').select('*').order('created_at', { ascending: false }),
+            sb.from('desk_settings').select('*').eq('id', 1).maybeSingle()
+          ]);
+          if (pRes.error) throw pRes.error;
+          if (rRes.error) throw rRes.error;
+          if (vRes.error) throw vRes.error;
+          if (iRes.error) throw iRes.error;
+
+          state.properties = (pRes.data || []).map(mapPropFromDb);
+          state.requirements = (rRes.data || []).map(mapReqFromDb);
+          var vm = {};
+          (vRes.data || []).forEach(function (v) {
+            vm[v.ref_id] = {
+              kind: v.kind, name: v.contact_name, phone: v.phone,
+              email: v.email || '', address: v.exact_address_or_survey || '',
+              submittedAt: v.created_at ? new Date(v.created_at).toLocaleString('en-IN') : ''
+            };
+          });
+          state.vault = vm;
+          state.inbox = (iRes.data || []).map(mapInboxFromDb);
+          if (sRes.data) {
+            state.settings.mediatorName = sRes.data.mediator_name || 'Vignesh R';
+            state.settings.phone = sRes.data.phone || '';
+            state.settings.whatsapp = sRes.data.whatsapp || '';
+            state.settings.email = sRes.data.email || '';
+            state.settings.baseCity = sRes.data.base_city || 'Chennai / Tiruvallur • Pan-India Desk';
+          }
+          syncBranding();
+          updateBadges();
+          renderHeroStats();
+          renderAdminView();
+          if (showToast) toast('Admin Desk synced!');
+        } catch (err) {
+          console.error(err);
+          toast('Admin sync denied or failed: ' + (err.message || 'Check Admin Email in SQL'));
+        }
+      };
+
+      /* ---------------- HELPERS ---------------- */
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+      function fmtPrice(cr, purpose) {
+        var n = Number(cr) || 0;
+        var label = n < 1 ? ('₹' + Math.round(n * 100) + ' Lakh') : ('₹' + (n % 1 === 0 ? n.toFixed(0) : n.toFixed(2).replace(/0$/, '')) + ' Cr');
+        return purpose === 'Lease' ? label + '/yr*' : label;
+      }
+      function toast(msg) {
+        var el = document.getElementById('toast-root');
+        el.className = 'toast';
+        el.textContent = msg;
+        clearTimeout(toast._t);
+        toast._t = setTimeout(function () { el.className = 'hidden'; }, 3200);
+      }
+      window.copyText = function (txt, msg) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(function () { toast(msg || 'Copied!'); }).catch(function () { fallbackCopy(txt, msg); });
+        } else { fallbackCopy(txt, msg); }
+      };
+      function fallbackCopy(txt, msg) {
+        var ta = document.createElement('textarea');
+        ta.value = txt; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); toast(msg || 'Copied!'); } catch (e) { toast('Copy failed — please select manually.'); }
+        document.body.removeChild(ta);
+      }
+
+      /* ---------------- ANTI-BYPASS CONTACT BLOCKER ---------------- */
+      function detectContactLeak(text) {
+        if (!text) return null;
+        var s = String(text);
+        var checks = [
+          { re: /(?:\+?\d[\s\-\.]*){7,14}\d/g, reason: 'Phone / digit sequence detected' },
+          { re: /[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}/g, reason: 'Email address detected' },
+          { re: /(https?:\/\/|www\.|wa\.me|t\.me|bit\.ly|instagram\.com|linkedin\.com|[a-z0-9\-]+\.(com|in|org|net|co\.in)\b)/gi, reason: 'Website / link detected' },
+          { re: /(^|\s)@[a-zA-Z0-9_]{3,}/g, reason: 'Social handle (@username) detected' },
+          { re: /\b(call\s*me|ping\s*me|dm\s*me|text\s*me|whatsapp|whats\s*app|telegram|my\s*number|direct\s*contact|direct\s*deal|phone\s*no|mobile\s*no|cell\s*no|en\s*number|call\s*pannu)\b/gi, reason: 'Direct contact phrase detected' }
+        ];
+        for (var i = 0; i < checks.length; i++) {
+          var m = s.match(checks[i].re);
+          if (m && m.length) return checks[i].reason + ' ("' + m[0].trim() + '")';
+        }
+        return null;
+      }
+
+      window.checkFormFirewall = function (kind) {
+        var ids = kind === 'prop'
+          ? ['p-title', 'p-city', 'p-state', 'p-corridor', 'p-area', 'p-specs', 'p-desc']
+          : ['rq-title', 'rq-city', 'rq-area', 'rq-notes'];
+        var msgEl = document.getElementById(kind === 'prop' ? 'prop-firewall-msg' : 'req-firewall-msg');
+        var btn = document.getElementById(kind === 'prop' ? 'prop-submit-btn' : 'req-submit-btn');
+        var issue = null;
+        ids.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (!el) return;
+          var found = detectContactLeak(el.value);
+          if (found) { el.classList.add('input-blocked'); if (!issue) issue = found; }
+          else { el.classList.remove('input-blocked'); }
+        });
+        if (issue) {
+          msgEl.classList.remove('hidden');
+          msgEl.textContent = '🚫 Blocked by Anti-Bypass Firewall: ' + issue + '. Remove contact info from public fields and place it ONLY in the Private Vault box below.';
+          btn.disabled = true;
+          return false;
+        }
+        msgEl.classList.add('hidden');
+        msgEl.textContent = '';
+        btn.disabled = false;
+        return true;
+      };
+
+      /* ---------------- CUSTOM INLINE SVG ARTWORK ---------------- */
+      function getCategorySVG(type) {
+        if (type === 'Warehouse / 3PL Shed') {
+          return '<svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gw" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e3a5f"/></linearGradient></defs><rect width="400" height="180" fill="url(#gw)"/><rect x="0" y="138" width="400" height="42" fill="#334155"/><path d="M40 76 L200 38 L360 76 L360 138 L40 138 Z" fill="#e2e8f0"/><path d="M40 76 L200 38 L360 76 L360 86 L200 50 L40 86 Z" fill="#059669"/><rect x="74" y="96" width="38" height="42" rx="2" fill="#1e293b"/><rect x="132" y="96" width="38" height="42" rx="2" fill="#1e293b"/><rect x="190" y="96" width="38" height="42" rx="2" fill="#1e293b"/><rect x="248" y="96" width="38" height="42" rx="2" fill="#1e293b"/><rect x="306" y="96" width="32" height="20" rx="2" fill="#38bdf8"/><rect x="28" y="148" width="54" height="5" fill="#f59e0b" opacity="0.8"/><rect x="120" y="148" width="54" height="5" fill="#f59e0b" opacity="0.8"/><rect x="212" y="148" width="54" height="5" fill="#f59e0b" opacity="0.8"/><rect x="304" y="148" width="54" height="5" fill="#f59e0b" opacity="0.8"/></svg>';
+        }
+        if (type === 'Industrial Land') {
+          return '<svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gi" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#065f46"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect width="400" height="180" fill="url(#gi)"/><polygon points="0,180 400,180 400,115 0,130" fill="#14532d"/><polygon points="75,112 295,104 370,152 25,160" fill="#22c55e" fill-opacity="0.32" stroke="#86efac" stroke-width="2" stroke-dasharray="6 4"/><path d="M0 165 L400 148" stroke="#f59e0b" stroke-width="8"/><path d="M0 165 L400 148" stroke="#fff" stroke-width="1.5" stroke-dasharray="14 10"/><circle cx="78" cy="112" r="5" fill="#fbbf24"/><circle cx="295" cy="104" r="5" fill="#fbbf24"/><circle cx="370" cy="152" r="5" fill="#fbbf24"/><circle cx="25" cy="160" r="5" fill="#fbbf24"/><circle cx="330" cy="54" r="22" fill="#f59e0b" opacity="0.28"/><circle cx="330" cy="54" r="13" fill="#fbbf24" opacity="0.85"/></svg>';
+        }
+        if (type === 'Commercial Complex') {
+          return '<svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f766e"/></linearGradient></defs><rect width="400" height="180" fill="url(#gc)"/><rect x="0" y="142" width="400" height="38" fill="#0f172a"/><rect x="70" y="48" width="260" height="94" rx="4" fill="#f1f5f9"/><rect x="64" y="40" width="272" height="12" rx="3" fill="#d97706"/><rect x="88" y="64" width="40" height="26" rx="2" fill="#0284c7" opacity="0.85"/><rect x="142" y="64" width="40" height="26" rx="2" fill="#0284c7" opacity="0.85"/><rect x="196" y="64" width="40" height="26" rx="2" fill="#0284c7" opacity="0.85"/><rect x="250" y="64" width="60" height="26" rx="2" fill="#0284c7" opacity="0.85"/><rect x="88" y="102" width="62" height="40" fill="#1e293b"/><rect x="166" y="102" width="68" height="40" fill="#059669"/><rect x="250" y="102" width="60" height="40" fill="#1e293b"/></svg>';
+        }
+        if (type === 'Office / IT Park') {
+          return '<svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1d4ed8"/></linearGradient></defs><rect width="400" height="180" fill="url(#go)"/><rect x="0" y="146" width="400" height="34" fill="#0f172a"/><rect x="92" y="28" width="90" height="118" rx="3" fill="#38bdf8" opacity="0.85"/><rect x="194" y="46" width="118" height="100" rx="3" fill="#e2e8f0"/><g fill="#1e40af" opacity="0.4"><rect x="104" y="42" width="66" height="8"/><rect x="104" y="60" width="66" height="8"/><rect x="104" y="78" width="66" height="8"/><rect x="104" y="96" width="66" height="8"/><rect x="208" y="62" width="90" height="9"/><rect x="208" y="80" width="90" height="9"/><rect x="208" y="98" width="90" height="9"/><rect x="208" y="116" width="90" height="9"/></g></svg>';
+        }
+        if (type === 'Retail / Showroom') {
+          return '<svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#312e81"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect width="400" height="180" fill="url(#gr)"/><rect x="0" y="142" width="400" height="38" fill="#1e293b"/><rect x="65" y="54" width="270" height="88" rx="4" fill="#ffffff"/><rect x="55" y="44" width="290" height="18" rx="4" fill="#f59e0b"/><rect x="85" y="76" width="110" height="58" rx="3" fill="#38bdf8" opacity="0.6"/><rect x="210" y="76" width="105" height="58" rx="3" fill="#10b981" opacity="0.45"/><rect x="196" y="76" width="8" height="66" fill="#0f172a"/></svg>';
+        }
+        return '<svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gh" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7c2d12"/><stop offset="100%" stop-color="#0f172a"/></linearGradient></defs><rect width="400" height="180" fill="url(#gh)"/><polygon points="150,70 250,70 390,180 10,180" fill="#334155"/><path d="M200 74 L200 180" stroke="#fbbf24" stroke-width="5" stroke-dasharray="14 10"/><rect x="56" y="96" width="66" height="40" rx="4" fill="#10b981" opacity="0.75"/><rect x="278" y="96" width="66" height="40" rx="4" fill="#f59e0b" opacity="0.82"/><circle cx="200" cy="46" r="18" fill="#fde68a" opacity="0.85"/></svg>';
+      }
+
+      /* ---------------- I18N & BRAND SYNC ---------------- */
+      function syncBranding() {
+        var name = state.settings.mediatorName || 'Vignesh R';
+        document.getElementById('strip-mediator-name').textContent = name;
+        document.getElementById('nav-mediator-short').textContent = ' ' + name;
+        document.getElementById('pitch-med-name').textContent = name;
+        document.getElementById('ad-head-name').textContent = name;
+        document.getElementById('ft-med-name').textContent = name;
+        document.getElementById('ft-med-city').textContent = state.settings.baseCity || 'Chennai / Tiruvallur • Pan-India Desk';
+
+        var pill = document.getElementById('cloud-mode-pill');
+        var setupBanner = document.getElementById('setup-banner');
+        if (CLOUD_MODE) {
+          pill.className = 'mode-pill mode-live';
+          pill.textContent = '● Live Cloud';
+          setupBanner.classList.add('hidden');
+        } else {
+          pill.className = 'mode-pill mode-demo';
+          pill.textContent = '● Setup Pending (Demo)';
+          setupBanner.classList.remove('hidden');
+        }
+
+        var dict = I18N[state.lang] || I18N.en;
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          var k = el.getAttribute('data-i18n');
+          if (dict[k]) el.textContent = dict[k];
+        });
+        document.getElementById('lang-btn').textContent = state.lang === 'en' ? 'தமிழ்' : 'EN';
+      }
+
+      window.toggleLang = function () {
+        state.lang = state.lang === 'en' ? 'ta' : 'en';
+        if (!CLOUD_MODE) saveLocalDemoState();
+        syncBranding();
+        renderHeroStats();
+      };
+
+      function updateBadges() {
+        var sc = document.getElementById('nav-saved-cnt');
+        if (state.saved.length > 0) { sc.textContent = state.saved.length; sc.classList.remove('hidden'); }
+        else { sc.classList.add('hidden'); }
+
+        var pendingCount = state.properties.filter(function (p) { return p.status === 'pending'; }).length
+          + state.requirements.filter(function (r) { return r.status === 'pending'; }).length;
+        var newMsgs = state.inbox.filter(function (m) { return m.status === 'New'; }).length;
+        var ac = document.getElementById('nav-admin-cnt');
+        var total = pendingCount + newMsgs;
+        if (total > 0 && adminUnlocked) { ac.textContent = total; ac.classList.remove('hidden'); }
+        else { ac.classList.add('hidden'); }
+      }
+
+      /* ---------------- HERO STATS ---------------- */
+      function renderHeroStats() {
+        var liveProps = state.properties.filter(function (p) { return p.status === 'live'; });
+        var liveReqs = state.requirements.filter(function (r) { return r.status === 'live'; });
+        var cities = {};
+        liveProps.forEach(function (p) { cities[p.city] = true; });
+        var totalVal = liveProps.reduce(function (acc, p) { return acc + (Number(p.priceCr) || 0); }, 0);
+        document.getElementById('hero-stats').innerHTML =
+          '<div class="stat-box"><div class="stat-val">₹0</div><div class="stat-lbl">' + (state.lang === 'ta' ? 'பிளாட்ஃபார்ம் கட்டணம்' : 'Platform Fees Forever') + '</div></div>' +
+          '<div class="stat-box"><div class="stat-val">' + liveProps.length + '</div><div class="stat-lbl">' + (state.lang === 'ta' ? 'வணிக சொத்துக்கள்' : 'Live Commercial Listings') + '</div></div>' +
+          '<div class="stat-box"><div class="stat-val">' + Object.keys(cities).length + ' Hubs</div><div class="stat-lbl">' + (state.lang === 'ta' ? 'இந்திய முக்கிய நகரங்கள்' : 'Pan-India Corridors') + '</div></div>' +
+          '<div class="stat-box"><div class="stat-val">' + liveReqs.length + ' • ₹' + Math.round(totalVal) + 'Cr</div><div class="stat-lbl">' + (state.lang === 'ta' ? 'தேவைகள் • மதிப்பு' : 'Active Mandates & Stock') + '</div></div>';
+      }
+
+      /* ---------------- TAB NAVIGATION ---------------- */
+      window.switchTab = function (tab) {
+        currentTab = tab;
+        ['explore', 'requirements', 'post', 'tools', 'saved', 'admin'].forEach(function (t) {
+          document.getElementById('tab-' + t).classList.toggle('hidden', t !== tab);
+        });
+        document.getElementById('hero-section').classList.toggle('hidden', tab !== 'explore');
+        document.querySelectorAll('.nav-btn, .mob-btn').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-tab') === tab);
+        });
+        if (tab === 'explore') { populateCityFilter(); renderExplore(); }
+        if (tab === 'requirements') renderRequirements();
+        if (tab === 'saved') renderSaved();
+        if (tab === 'tools') { calcLand(); calcYield(); calcEMI(); populatePitchDropdown(); generatePitch(); }
+        if (tab === 'admin') renderAdminView();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      /* ---------------- EXPLORE ---------------- */
+      function populateCityFilter() {
+        var sel = document.getElementById('f-city');
+        var prev = sel.value || 'ALL';
+        var map = {};
+        state.properties.filter(function (p) { return p.status === 'live'; }).forEach(function (p) { map[p.city] = true; });
+        var opts = '<option value="ALL">All India Hubs</option>';
+        Object.keys(map).sort().forEach(function (c) {
+          opts += '<option value="' + esc(c) + '">' + esc(c) + '</option>';
+        });
+        sel.innerHTML = opts;
+        sel.value = map[prev] ? prev : 'ALL';
+      }
+      window.resetFilters = function () {
+        document.getElementById('f-search').value = '';
+        document.getElementById('f-city').value = 'ALL';
+        document.getElementById('f-type').value = 'ALL';
+        document.getElementById('f-purpose').value = 'ALL';
+        document.getElementById('f-budget').value = 'ALL';
+        renderExplore();
+      };
+      window.setViewMode = function (mode) {
+        viewMode = mode;
+        document.getElementById('vt-grid').classList.toggle('active', mode === 'grid');
+        document.getElementById('vt-table').classList.toggle('active', mode === 'table');
+        renderExplore();
+      };
+      window.renderExplore = function () {
+        var q = (document.getElementById('f-search').value || '').toLowerCase().trim();
+        var city = document.getElementById('f-city').value || 'ALL';
+        var type = document.getElementById('f-type').value || 'ALL';
+        var purpose = document.getElementById('f-purpose').value || 'ALL';
+        var budget = document.getElementById('f-budget').value || 'ALL';
+
+        var list = state.properties.filter(function (p) {
+          if (p.status !== 'live') return false;
+          if (city !== 'ALL' && p.city !== city) return false;
+          if (type !== 'ALL' && p.type !== type) return false;
+          if (purpose !== 'ALL' && p.purpose !== purpose) return false;
+          if (budget !== 'ALL') {
+            var rng = budget.split('-').map(Number);
+            if (p.priceCr < rng[0] || p.priceCr > rng[1]) return false;
+          }
+          if (q) {
+            var hay = (p.id + ' ' + p.title + ' ' + p.city + ' ' + p.state + ' ' + p.corridor + ' ' + p.type + ' ' + (p.specs || []).join(' ')).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+
+        document.getElementById('explore-count').textContent = 'Showing ' + list.length + ' blind-teaser listing(s) • Direct seller contact shielded';
+        var grid = document.getElementById('explore-grid');
+        var tbl = document.getElementById('explore-table');
+
+        if (!list.length) {
+          grid.classList.remove('hidden'); tbl.classList.add('hidden');
+          grid.innerHTML = '<div class="panel" style="grid-column:1/-1;text-align:center;padding:34px;">' +
+            '<div style="font-weight:800;margin-bottom:6px;">No live commercial listings match right now.</div>' +
+            '<div class="muted" style="margin-bottom:14px;">Post your commercial property for ₹0, or sign in to Admin Desk to approve pending submissions or seed sample test listings.</div>' +
+            '<button class="btn btn-primary btn-sm" onclick="switchTab(\'post\')">+ Post Property Free (₹0)</button></div>';
+          return;
+        }
+
+        if (viewMode === 'grid') {
+          grid.classList.remove('hidden'); tbl.classList.add('hidden');
+          grid.innerHTML = list.map(renderPropCard).join('');
+        } else {
+          grid.classList.add('hidden'); tbl.classList.remove('hidden');
+          var rows = list.map(function (p) {
+            return '<tr>' +
+              '<td><strong>' + esc(p.id) + '</strong>' + (p.isSample ? '<br><span class="tag tag-soft-amber">Sample</span>' : '') + '</td>' +
+              '<td><strong>' + esc(p.title) + '</strong><br><span class="muted">' + esc(p.corridor) + '</span></td>' +
+              '<td>' + esc(p.city) + ', ' + esc(p.state) + '</td>' +
+              '<td>' + esc(p.type) + '</td>' +
+              '<td><span class="tag tag-soft-emerald">' + esc(p.purpose) + '</span></td>' +
+              '<td>' + esc(p.area) + '</td>' +
+              '<td><strong>' + fmtPrice(p.priceCr, p.purpose) + '</strong></td>' +
+              '<td><button class="btn btn-navy btn-sm" onclick="openPropModal(\'' + esc(p.id) + '\')">View</button></td>' +
+            '</tr>';
+          }).join('');
+          tbl.innerHTML = '<table><thead><tr><th>ID</th><th>Title / Corridor</th><th>Hub</th><th>Category</th><th>Mode</th><th>Area</th><th>Indicative</th><th>Action</th></tr></thead><tbody>' + rows + '</tbody></table>';
+        }
+      };
+
+      function renderPropCard(p) {
+        var isSaved = state.saved.indexOf(p.id) !== -1;
+        var chips = (p.specs || []).slice(0, 3).map(function (s) {
+          return '<span class="tag tag-soft-slate">' + esc(s) + '</span>';
+        }).join('');
+        return '<article class="prop-card">' +
+          '<div class="prop-art">' + getCategorySVG(p.type) +
+            '<div class="art-top-badges">' +
+              '<span class="tag tag-emerald">' + esc(p.purpose) + '</span>' +
+              (p.isSample ? '<span class="tag tag-amber">Sample</span>' : '<span class="tag">Verified Teaser</span>') +
+            '</div>' +
+          '</div>' +
+          '<div class="prop-body">' +
+            '<div class="prop-id-row"><span>' + esc(p.id) + ' • ' + esc(p.type) + '</span><span>🔒 Shielded</span></div>' +
+            '<h3 class="prop-title">' + esc(p.title) + '</h3>' +
+            '<div class="prop-loc">📍 ' + esc(p.corridor) + ', ' + esc(p.city) + ' (' + esc(p.state) + ')</div>' +
+            '<div class="prop-specs">' + chips + '</div>' +
+            '<div class="prop-price-row">' +
+              '<span class="prop-price">' + fmtPrice(p.priceCr, p.purpose) + '</span>' +
+              '<span class="prop-area">' + esc(p.area) + '</span>' +
+            '</div>' +
+            '<div class="prop-actions">' +
+              '<button class="btn btn-navy btn-sm" style="flex:1;" onclick="openPropModal(\'' + esc(p.id) + '\')">Blind Teaser & Inquire</button>' +
+              '<button class="btn btn-outline btn-sm" title="Save bookmark" onclick="toggleSave(\'' + esc(p.id) + '\')">' + (isSaved ? '⭐' : '☆') + '</button>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+      }
+
+      window.toggleSave = function (id) {
+        var idx = state.saved.indexOf(id);
+        if (idx === -1) { state.saved.push(id); toast('Saved ' + id + ' to shortlist'); }
+        else { state.saved.splice(idx, 1); toast('Removed ' + id); }
+        persistSavedIds();
+        if (currentTab === 'explore') renderExplore();
+        if (currentTab === 'saved') renderSaved();
+      };
+
+      function renderSaved() {
+        var items = state.properties.filter(function (p) { return p.status === 'live' && state.saved.indexOf(p.id) !== -1; });
+        var el = document.getElementById('saved-grid');
+        if (!items.length) {
+          el.innerHTML = '<div class="panel" style="grid-column:1/-1;text-align:center;padding:34px;">No saved properties yet. Tap ☆ on any listing in Explore to build your shortlist.</div>';
+          return;
+        }
+        el.innerHTML = items.map(renderPropCard).join('');
+      }
+
+      /* ---------------- PROPERTY DETAIL MODAL ---------------- */
+      window.openPropModal = function (id) {
+        var p = state.properties.find(function (x) { return x.id === id; });
+        if (!p) return;
+        var med = state.settings.mediatorName || 'Vignesh R';
+        var teaser = [
+          '🏢 BLIND PROPERTY TEASER — ' + p.id, p.title,
+          'Hub: ' + p.corridor + ', ' + p.city + ', ' + p.state,
+          'Category: ' + p.type + ' | Mode: ' + p.purpose,
+          'Area: ' + p.area + ' | Indicative: ' + fmtPrice(p.priceCr, p.purpose),
+          'Specs: ' + (p.specs || []).join(', '),
+          'Docs: ' + (p.docs || 'Under NDA'),
+          '---', '₹0 Platform Fee • Zero Direct Contact', 'Exclusive Mediator Desk: ' + med
+        ].join('\n');
+
+        var root = document.getElementById('modal-root');
+        root.className = 'modal-backdrop';
+        root.innerHTML =
+          '<div class="modal" role="dialog" aria-modal="true">' +
+            '<div class="modal-head">' +
+              '<div>' +
+                '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:5px;">' +
+                  '<span class="tag tag-soft-blue">' + esc(p.id) + '</span>' +
+                  '<span class="tag tag-emerald">' + esc(p.purpose) + '</span>' +
+                  '<span class="tag tag-soft-emerald">₹0 Free Platform</span>' +
+                  (p.isSample ? '<span class="tag tag-amber">Sample Listing</span>' : '') +
+                '</div>' +
+                '<h3>' + esc(p.title) + '</h3>' +
+                '<div class="muted">📍 ' + esc(p.corridor) + ', ' + esc(p.city) + ', ' + esc(p.state) + '</div>' +
+              '</div>' +
+              '<button class="modal-close no-print" onclick="closeModal()">×</button>' +
+            '</div>' +
+            '<div class="modal-body">' +
+              '<div style="height:170px;border-radius:12px;overflow:hidden;margin-bottom:14px;">' + getCategorySVG(p.type) + '</div>' +
+              '<div class="spec-grid">' +
+                '<div class="spec-tile"><div class="k">Indicative Price</div><div class="v" style="color:var(--emerald-d);">' + fmtPrice(p.priceCr, p.purpose) + '</div></div>' +
+                '<div class="spec-tile"><div class="k">Area / Size</div><div class="v">' + esc(p.area) + '</div></div>' +
+                '<div class="spec-tile"><div class="k">Category</div><div class="v">' + esc(p.type) + '</div></div>' +
+              '</div>' +
+              '<p style="margin:0 0 10px;font-size:14px;">' + esc(p.desc) + '</p>' +
+              '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">' +
+                (p.specs || []).map(function (s) { return '<span class="tag tag-soft-slate">✓ ' + esc(s) + '</span>'; }).join('') +
+              '</div>' +
+              '<div class="alert alert-blue" style="margin-bottom:14px;font-size:12px;"><span>📄</span><span><strong>Document Status:</strong> ' + esc(p.docs || 'Shared upon NCNDA with ' + med) + '</span></div>' +
+              '<div class="alert alert-emerald" style="margin-bottom:16px;font-size:12.5px;"><span>🛡️</span><span><strong>Strict Privacy Firewall:</strong> Direct owner/seller contact & exact survey numbers are hidden. Site visits, pricing & NCNDA route exclusively through <strong>' + esc(med) + '</strong>.</span></div>' +
+              '<div class="no-print" style="display:flex;flex-wrap:wrap;gap:8px;">' +
+                '<button class="btn btn-primary" style="flex:1;" onclick="openContactForRef(\'prop\', \'' + esc(p.id) + '\')">Message ' + esc(med) + ' Exclusively</button>' +
+                '<button class="btn btn-outline btn-sm" id="copy-teaser-btn">📋 Copy Teaser</button>' +
+                '<button class="btn btn-outline btn-sm" onclick="window.print()">🖨 Print Sheet</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
+        document.getElementById('copy-teaser-btn').onclick = function () { copyText(teaser, 'Blind Teaser copied!'); };
+      };
+
+      /* ---------------- EXCLUSIVE CONTACT MODAL ---------------- */
+      window.openContactForRef = function (kind, id) {
+        var arr = kind === 'prop' ? state.properties : state.requirements;
+        var item = arr.find(function (x) { return x.id === id; });
+        window.openContactModal({
+          type: kind === 'prop' ? 'Property Inquiry' : 'Pitch Matching Property',
+          refId: id, title: item ? item.title : ''
+        });
+      };
+      window.openContactModal = function (ctx) {
+        ctx = ctx || {};
+        var s = state.settings;
+        var med = s.mediatorName || 'Vignesh R';
+        var hasPhone = !!(s.phone && s.phone.trim());
+        var hasWA = !!(s.whatsapp && s.whatsapp.trim());
+        var hasMail = !!(s.email && s.email.trim());
+
+        var directBtns = '';
+        if (hasPhone || hasWA || hasMail) {
+          directBtns = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;">' +
+            (hasPhone ? '<a class="btn btn-navy btn-sm" href="tel:' + esc(s.phone.replace(/\s+/g, '')) + '">📞 Call ' + esc(med) + '</a>' : '') +
+            (hasWA ? '<a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://wa.me/' + esc(s.whatsapp.replace(/\D/g, '')) + '?text=' + encodeURIComponent('Hi ' + med + ', inquiry regarding ' + (ctx.refId || 'PropInd Commercial')) + '">💬 WhatsApp ' + esc(med) + '</a>' : '') +
+            (hasMail ? '<a class="btn btn-outline btn-sm" href="mailto:' + esc(s.email) + '?subject=' + encodeURIComponent('PropInd Commercial Inquiry ' + (ctx.refId || '')) + '">✉️ Email ' + esc(med) + '</a>' : '') +
+          '</div>';
+        } else {
+          directBtns = '<div class="alert alert-amber" style="margin-bottom:14px;font-size:12px;"><span>ℹ️</span><span>Direct Call / WhatsApp / Email buttons appear here once <strong>' + esc(med) + '</strong> configures them in Admin Desk. Messages sent below go privately straight to <strong>' + esc(med) + '</strong>.</span></div>';
+        }
+
+        var root = document.getElementById('modal-root');
+        root.className = 'modal-backdrop';
+        root.innerHTML =
+          '<div class="modal" style="max-width:540px;" role="dialog" aria-modal="true">' +
+            '<div class="modal-head">' +
+              '<div>' +
+                '<span class="tag tag-emerald" style="margin-bottom:4px;">₹0 Free • Single-Point Exclusive Desk</span>' +
+                '<h3>Contact ' + esc(med) + '</h3>' +
+                '<div class="muted">' + esc(ctx.refId ? (ctx.refId + ' — ' + (ctx.title || ctx.type)) : (ctx.type || 'Commercial Real Estate Inquiry')) + '</div>' +
+              '</div>' +
+              '<button class="modal-close" onclick="closeModal()">×</button>' +
+            '</div>' +
+            '<div class="modal-body">' +
+              directBtns +
+              '<form id="inq-form">' +
+                '<div class="grid-2">' +
+                  '<div class="field"><label>Your Name *</label><input id="in-name" class="input" required placeholder="Full name" /></div>' +
+                  '<div class="field"><label>Your Role *</label><select id="in-role" class="select"><option>Corporate Buyer / Investor</option><option>IPC / Co-Broker</option><option>Landowner / Seller</option><option>3PL / Tenant</option></select></div>' +
+                  '<div class="field"><label>Mobile / WhatsApp (Private) *</label><input id="in-phone" class="input" required placeholder="Only Vignesh R sees this" /></div>' +
+                  '<div class="field"><label>Email (Optional)</label><input id="in-email" class="input" type="email" placeholder="Optional" /></div>' +
+                '</div>' +
+                '<div class="field" style="margin-top:10px;"><label>Message / Site Visit or Pitch Request *</label><textarea id="in-msg" class="textarea" required placeholder="Share your mandate, timeline or preferred briefing slot..."></textarea></div>' +
+                '<div style="margin-top:14px;display:flex;gap:8px;">' +
+                  '<button type="submit" id="inq-send-btn" class="btn btn-primary" style="flex:1;">Send Privately to ' + esc(med) + '</button>' +
+                  '<button type="button" class="btn btn-outline" onclick="closeModal()">Cancel</button>' +
+                '</div>' +
+              '</form>' +
+            '</div>' +
+          '</div>';
+
+        document.getElementById('inq-form').onsubmit = async function (e) {
+          e.preventDefault();
+          var btn = document.getElementById('inq-send-btn');
+          btn.disabled = true; btn.textContent = 'Sending...';
+          var payload = {
+            p_ref_id: ctx.refId || 'GENERAL',
+            p_type: ctx.type || 'Desk Inquiry',
+            p_name: document.getElementById('in-name').value.trim(),
+            p_role: document.getElementById('in-role').value,
+            p_phone: document.getElementById('in-phone').value.trim(),
+            p_email: document.getElementById('in-email').value.trim(),
+            p_message: document.getElementById('in-msg').value.trim()
+          };
+          try {
+            if (CLOUD_MODE) {
+              var res = await sb.rpc('submit_desk_inquiry', payload);
+              if (res.error) throw res.error;
+              closeModal();
+              toast('Sent privately to ' + med + '! Ref: ' + res.data);
+              if (adminUnlocked) refreshAdminData(false);
+            } else {
+              var ticket = 'MSG-' + (3001 + state.inbox.length);
+              state.inbox.unshift({
+                ticket: ticket, ts: new Date().toLocaleString('en-IN'),
+                refId: payload.p_ref_id, type: payload.p_type, name: payload.p_name,
+                role: payload.p_role, phone: payload.p_phone, email: payload.p_email,
+                message: payload.p_message, status: 'New'
+              });
+              saveLocalDemoState();
+              closeModal();
+              toast('Saved to local demo inbox! Ref: ' + ticket);
+            }
+          } catch (err) {
+            btn.disabled = false; btn.textContent = 'Send Privately to ' + med;
+            toast('Send failed: ' + (err.message || 'Try again'));
+          }
+        };
+      };
+      window.closeModal = function () {
+        var root = document.getElementById('modal-root');
+        root.className = 'hidden'; root.innerHTML = '';
+      };
+
+      /* ---------------- REQUIREMENTS DESK ---------------- */
+      window.toggleReqForm = function () {
+        document.getElementById('req-form-panel').classList.toggle('hidden');
+      };
+      function renderRequirements() {
+        var live = state.requirements.filter(function (r) { return r.status === 'live'; });
+        var el = document.getElementById('req-grid');
+        var med = state.settings.mediatorName || 'Vignesh R';
+        if (!live.length) {
+          el.innerHTML = '<div class="panel" style="grid-column:1/-1;text-align:center;padding:30px;">No live buyer requirements posted yet.</div>';
+          return;
+        }
+        el.innerHTML = live.map(function (r) {
+          return '<div class="panel" style="display:flex;flex-direction:column;gap:8px;">' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">' +
+              '<div><span class="tag tag-soft-blue">' + esc(r.id) + '</span> <span class="tag tag-soft-emerald">' + esc(r.purpose) + '</span> ' + (r.isSample ? '<span class="tag tag-amber">Sample</span>' : '') + '</div>' +
+              '<span style="font-size:11px;font-weight:700;color:var(--muted);">🔒 Buyer Shielded</span>' +
+            '</div>' +
+            '<h3 style="margin:0;font-size:16px;">' + esc(r.title) + '</h3>' +
+            '<div class="muted">📍 ' + esc(r.city) + ' • ' + esc(r.type) + ' • Area: <strong>' + esc(r.area) + '</strong></div>' +
+            '<p style="margin:0;font-size:13px;">' + esc(r.notes) + '</p>' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--border);padding-top:10px;margin-top:auto;flex-wrap:wrap;gap:8px;">' +
+              '<strong style="color:var(--emerald-d);font-size:16px;">Up to ' + fmtPrice(r.budgetCr, r.purpose) + '</strong>' +
+              '<button class="btn btn-primary btn-sm" onclick="openContactForRef(\'req\', \'' + esc(r.id) + '\')">Pitch via ' + esc(med) + '</button>' +
+            '</div>' +
+          '</div>';
+        }).join('');
+      }
+
+      window.submitRequirement = async function (e) {
+        e.preventDefault();
+        if (!checkFormFirewall('req')) return;
+        var btn = document.getElementById('req-submit-btn');
+        btn.disabled = true; btn.textContent = 'Submitting...';
+        var payload = {
+          p_title: document.getElementById('rq-title').value.trim(),
+          p_city: document.getElementById('rq-city').value.trim(),
+          p_type: document.getElementById('rq-type').value,
+          p_purpose: document.getElementById('rq-purpose').value,
+          p_budget_cr: Number(document.getElementById('rq-budget').value) || 0,
+          p_area: document.getElementById('rq-area').value.trim(),
+          p_notes: document.getElementById('rq-notes').value.trim(),
+          p_buyer_name: document.getElementById('rq-v-name').value.trim(),
+          p_buyer_phone: document.getElementById('rq-v-phone').value.trim(),
+          p_buyer_email: document.getElementById('rq-v-email').value.trim()
+        };
+        try {
+          if (CLOUD_MODE) {
+            var res = await sb.rpc('submit_blind_requirement', payload);
+            if (res.error) throw res.error;
+            document.getElementById('req-form').reset();
+            toggleReqForm();
+            toast('Requirement ' + res.data + ' sent to Vignesh R for review!');
+            if (adminUnlocked) refreshAdminData(false);
+          } else {
+            var id = 'REQ-' + (2001 + state.requirements.length);
+            state.requirements.unshift({
+              id: id, status: 'pending', isSample: false,
+              title: payload.p_title, city: payload.p_city, type: payload.p_type,
+              purpose: payload.p_purpose, budgetCr: payload.p_budget_cr,
+              area: payload.p_area, notes: payload.p_notes
+            });
+            state.vault[id] = {
+              kind: 'Buyer Requirement', name: payload.p_buyer_name,
+              phone: payload.p_buyer_phone, email: payload.p_buyer_email,
+              submittedAt: new Date().toLocaleString('en-IN')
+            };
+            saveLocalDemoState();
+            document.getElementById('req-form').reset();
+            toggleReqForm();
+            toast('Requirement ' + id + ' saved to local demo Pending Review!');
+          }
+        } catch (err) {
+          toast('Submit blocked: ' + (err.message || 'Check inputs'));
+        } finally {
+          btn.disabled = false; btn.textContent = 'Submit to Pending Review (₹0)';
+        }
+      };
+
+      /* ---------------- POST PROPERTY ---------------- */
+      window.submitProperty = async function (e) {
+        e.preventDefault();
+        if (!checkFormFirewall('prop')) return;
+        var btn = document.getElementById('prop-submit-btn');
+        btn.disabled = true; btn.textContent = 'Submitting...';
+        var specsRaw = document.getElementById('p-specs').value.trim();
+        var specsArr = specsRaw ? specsRaw.split(',').map(function (x) { return x.trim(); }).filter(Boolean) : ['Commercial Asset'];
+        var payload = {
+          p_title: document.getElementById('p-title').value.trim(),
+          p_type: document.getElementById('p-type').value,
+          p_city: document.getElementById('p-city').value.trim(),
+          p_state: document.getElementById('p-state').value.trim(),
+          p_corridor: document.getElementById('p-corridor').value.trim(),
+          p_purpose: document.getElementById('p-purpose').value,
+          p_price_cr: Number(document.getElementById('p-price').value) || 0,
+          p_area: document.getElementById('p-area').value.trim(),
+          p_specs: specsArr,
+          p_desc: document.getElementById('p-desc').value.trim(),
+          p_owner_name: document.getElementById('p-v-name').value.trim(),
+          p_owner_phone: document.getElementById('p-v-phone').value.trim(),
+          p_owner_email: document.getElementById('p-v-email').value.trim(),
+          p_owner_addr: document.getElementById('p-v-addr').value.trim()
+        };
+        try {
+          if (CLOUD_MODE) {
+            var res = await sb.rpc('submit_blind_property', payload);
+            if (res.error) throw res.error;
+            document.getElementById('prop-form').reset();
+            toast('Submitted ' + res.data + '! Awaiting Vignesh R approval.');
+            if (adminUnlocked) refreshAdminData(false);
+          } else {
+            var id = 'PROP-' + (1001 + state.properties.length);
+            state.properties.unshift({
+              id: id, status: 'pending', isSample: false,
+              title: payload.p_title, type: payload.p_type, city: payload.p_city,
+              state: payload.p_state, corridor: payload.p_corridor, purpose: payload.p_purpose,
+              priceCr: payload.p_price_cr, area: payload.p_area, specs: specsArr,
+              desc: payload.p_desc, docs: 'Pending Mediator Verification'
+            });
+            state.vault[id] = {
+              kind: 'Property Owner', name: payload.p_owner_name,
+              phone: payload.p_owner_phone, email: payload.p_owner_email,
+              address: payload.p_owner_addr, submittedAt: new Date().toLocaleString('en-IN')
+            };
+            saveLocalDemoState();
+            document.getElementById('prop-form').reset();
+            toast('Submitted ' + id + ' to local demo Pending Review!');
+          }
+        } catch (err) {
+          toast('Submit blocked: ' + (err.message || 'Check inputs'));
+        } finally {
+          btn.disabled = false; btn.textContent = 'Submit Property for Admin Review (₹0)';
+        }
+      };
+
+      /* ---------------- TOOLS ---------------- */
+      window.switchTool = function (tool) {
+        currentTool = tool;
+        ['land', 'yield', 'emi', 'pitch'].forEach(function (t) {
+          document.getElementById('tool-' + t).classList.toggle('hidden', t !== tool);
+        });
+        document.querySelectorAll('#tab-tools .sub-tab').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-tool') === tool);
+        });
+        if (tool === 'pitch') { populatePitchDropdown(); generatePitch(); }
+      };
+      window.calcLand = function () {
+        var val = parseFloat(document.getElementById('lc-val').value) || 0;
+        var unit = document.getElementById('lc-unit').value;
+        var bigha = parseFloat(document.getElementById('lc-bigha').value) || 27000;
+        var factors = { sqft:1, sqm:10.7639, ground:2400, cent:435.6, guntha:1089, acre:43560, hectare:107639.1, bigha:bigha };
+        var sqft = val * (factors[unit] || 1);
+        var items = [
+          ['Sq. Feet (sq.ft.)', sqft.toLocaleString('en-IN', { maximumFractionDigits: 1 })],
+          ['Sq. Meters (sq.m.)', (sqft / 10.7639).toLocaleString('en-IN', { maximumFractionDigits: 1 })],
+          ['Ground (TN • 2,400)', (sqft / 2400).toLocaleString('en-IN', { maximumFractionDigits: 3 })],
+          ['Cent (TN/KL • 435.6)', (sqft / 435.6).toLocaleString('en-IN', { maximumFractionDigits: 2 })],
+          ['Guntha (MH/KA • 1,089)', (sqft / 1089).toLocaleString('en-IN', { maximumFractionDigits: 2 })],
+          ['Acre (43,560)', (sqft / 43560).toLocaleString('en-IN', { maximumFractionDigits: 4 })],
+          ['Hectare (107,639)', (sqft / 107639.1).toLocaleString('en-IN', { maximumFractionDigits: 4 })],
+          ['Bigha (Custom ' + Math.round(bigha).toLocaleString('en-IN') + ')', (sqft / bigha).toLocaleString('en-IN', { maximumFractionDigits: 3 })]
+        ];
+        document.getElementById('lc-out').innerHTML = items.map(function (it) {
+          return '<div class="conv-card"><div class="u">' + esc(it[0]) + '</div><div class="val">' + esc(it[1]) + '</div></div>';
+        }).join('');
+      };
+      window.calcYield = function () {
+        var valCr = parseFloat(document.getElementById('yc-val').value) || 0;
+        var rentL = parseFloat(document.getElementById('yc-rent').value) || 0;
+        var expL = parseFloat(document.getElementById('yc-exp').value) || 0;
+        var valL = valCr * 100, annGross = rentL * 12, noi = annGross - expL;
+        var grossY = valL > 0 ? (annGross / valL) * 100 : 0;
+        var netY = valL > 0 ? (noi / valL) * 100 : 0;
+        var payback = noi > 0 ? (valL / noi) : 0;
+        document.getElementById('yc-out').innerHTML =
+          '<div class="conv-card"><div class="u">Annual Gross Rent</div><div class="val">₹' + (annGross / 100).toFixed(2) + ' Cr</div></div>' +
+          '<div class="conv-card"><div class="u">Gross Rental Yield</div><div class="val" style="color:var(--blue);">' + grossY.toFixed(2) + '%</div></div>' +
+          '<div class="conv-card"><div class="u">Net Yield / Cap Rate</div><div class="val" style="color:var(--emerald-d);">' + netY.toFixed(2) + '%</div></div>' +
+          '<div class="conv-card"><div class="u">Annual NOI (Post-Exp.)</div><div class="val">₹' + (noi / 100).toFixed(2) + ' Cr</div></div>' +
+          '<div class="conv-card"><div class="u">Simple Payback</div><div class="val">' + (payback ? payback.toFixed(1) + ' yrs' : '—') + '</div></div>';
+      };
+      window.calcEMI = function () {
+        var pCr = parseFloat(document.getElementById('em-amt').value) || 0;
+        var rAnn = parseFloat(document.getElementById('em-rate').value) || 0;
+        var yrs = Math.max(1, parseInt(document.getElementById('em-yrs').value, 10) || 1);
+        var P = pCr * 1e7, r = rAnn / 12 / 100, n = yrs * 12;
+        var emi = r > 0 ? P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1) : (P / n);
+        var total = emi * n, interest = Math.max(0, total - P);
+        var pShare = total > 0 ? (P / total) : 0.5, circ = 2 * Math.PI * 58;
+        var pDash = circ * pShare, iDash = circ - pDash;
+        document.getElementById('emi-svg').innerHTML =
+          '<circle cx="80" cy="80" r="58" fill="none" stroke="#e2e8f0" stroke-width="22"/>' +
+          '<circle cx="80" cy="80" r="58" fill="none" stroke="#059669" stroke-width="22" stroke-dasharray="' + pDash + ' ' + circ + '" transform="rotate(-90 80 80)"/>' +
+          '<circle cx="80" cy="80" r="58" fill="none" stroke="#d97706" stroke-width="22" stroke-dasharray="' + iDash + ' ' + circ + '" stroke-dashoffset="-' + pDash + '" transform="rotate(-90 80 80)"/>' +
+          '<text x="80" y="76" text-anchor="middle" font-size="11" fill="#64748b" font-weight="700">EMI / MO</text>' +
+          '<text x="80" y="95" text-anchor="middle" font-size="14" fill="#0f172a" font-weight="800">₹' + (emi / 1e5).toFixed(2) + 'L</text>';
+        document.getElementById('emi-stats').innerHTML =
+          '<div class="converter-grid" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:0;">' +
+            '<div class="conv-card"><div class="u">Monthly EMI</div><div class="val">₹' + (emi / 1e5).toFixed(2) + ' L</div></div>' +
+            '<div class="conv-card"><div class="u">Principal (Green)</div><div class="val" style="color:var(--emerald-d);">₹' + pCr.toFixed(2) + ' Cr</div></div>' +
+            '<div class="conv-card"><div class="u">Total Interest (Amber)</div><div class="val" style="color:#b45309;">₹' + (interest / 1e7).toFixed(2) + ' Cr</div></div>' +
+          '</div>';
+      };
+      function populatePitchDropdown() {
+        var sel = document.getElementById('pg-prop');
+        var live = state.properties.filter(function (p) { return p.status === 'live'; });
+        sel.innerHTML = live.map(function (p) {
+          return '<option value="' + esc(p.id) + '">' + esc(p.id + ' — ' + p.city + ' • ' + p.type) + '</option>';
+        }).join('');
+      }
+      window.generatePitch = function () {
+        var id = document.getElementById('pg-prop').value;
+        var fmt = document.getElementById('pg-fmt').value;
+        var p = state.properties.find(function (x) { return x.id === id; });
+        var med = state.settings.mediatorName || 'Vignesh R';
+        var contactLine = state.settings.whatsapp ? ('WhatsApp / Call: ' + state.settings.whatsapp) : (state.settings.email ? ('Email: ' + state.settings.email) : 'Reach exclusively via ' + med + ' Desk');
+        if (!p) { document.getElementById('pg-out').textContent = 'No live listing available.'; return; }
+        var txt = '';
+        if (fmt === 'whatsapp') {
+          txt = '🏢 *OFF-MARKET COMMERCIAL TEASER* [' + p.id + ']\n📍 ' + p.corridor + ', ' + p.city + ' (' + p.state + ')\n• Type: ' + p.type + ' (' + p.purpose + ')\n• Size: ' + p.area + '\n• Indicative: ' + fmtPrice(p.priceCr, p.purpose) + '\n• Highlights: ' + (p.specs || []).join(' | ') + '\n\n✅ ₹0 Platform Fee • Strict Blind Teaser\n🔒 Exclusive Mandate Desk: *' + med + '*\n' + contactLine;
+        } else if (fmt === 'linkedin') {
+          txt = 'Institutional Commercial Opportunity | ' + p.city + ', ' + p.state + ' (' + p.id + ')\n\n' + p.title + '\n\nKey Snapshot:\n— Category: ' + p.type + ' (' + p.purpose + ')\n— Area: ' + p.area + '\n— Indicative Value: ' + fmtPrice(p.priceCr, p.purpose) + '\n— Attributes: ' + (p.specs || []).join(', ') + '\n\nZero platform fees. Blind teaser only — exact coordinates & docs shared under NDA exclusively via ' + med + '.\n\n#CommercialRealEstate #IndustrialLand #Warehousing #IndiaCRE #' + p.city.replace(/\s+/g, '');
+        } else {
+          txt = 'Subject: Blind Teaser [' + p.id + '] — ' + p.type + ' (' + p.area + ') in ' + p.city + ', ' + p.state + '\n\nDear Industrial / Capital Markets Desk,\n\nSharing an exclusive commercial mandate for your active corporate buyer / occupier requirements:\n\n• Reference ID: ' + p.id + '\n• Asset: ' + p.title + '\n• Location Belt: ' + p.corridor + ', ' + p.city + ', ' + p.state + '\n• Transaction Mode: ' + p.purpose + '\n• Area: ' + p.area + '\n• Indicative Price / Rent: ' + fmtPrice(p.priceCr, p.purpose) + '\n• Key Features: ' + (p.specs || []).join(', ') + '\n• Documentation: ' + (p.docs || 'Available post-NCNDA') + '\n\nOpen to 50-50 co-broking where applicable. Requesting interested buyers to register exclusively through my desk prior to site inspection.\n\nWarm regards,\n' + med + '\nExclusive Commercial Real Estate Desk — PropInd Commercial\n' + contactLine;
+        }
+        document.getElementById('pg-out').textContent = txt;
+      };
+      window.sharePitchWhatsApp = function () {
+        window.open('https://wa.me/?text=' + encodeURIComponent(document.getElementById('pg-out').textContent || ''), '_blank', 'noopener');
+      };
+
+      /* ---------------- ADMIN DESK (REAL SUPABASE AUTH) ---------------- */
+      function renderAdminLockBox() {
+        var box = document.getElementById('admin-lock');
+        var med = state.settings.mediatorName || 'Vignesh R';
+        if (CLOUD_MODE) {
+          box.innerHTML =
+            '<div style="text-align:center;font-size:34px;margin-bottom:4px;">🔐</div>' +
+            '<h2 style="margin:0 0 6px;text-align:center;">Exclusive Admin Sign-In</h2>' +
+            '<p class="muted" style="margin:0 0 14px;text-align:center;">Protected by Supabase Auth &amp; Server-Side RLS. Only <strong>' + esc(med) + '</strong> can access Private Vault &amp; Inbox.</p>' +
+            '<form onsubmit="signInAdminCloud(event)">' +
+              '<div class="field" style="margin-bottom:10px;"><label>Admin Email</label><input id="ad-email" type="email" class="input" required value="' + esc(cfgEmailHint) + '" placeholder="you@domain.com" autocomplete="username" /></div>' +
+              '<div class="field" style="margin-bottom:14px;"><label>Password</label><input id="ad-pass" type="password" class="input" required placeholder="••••••••" autocomplete="current-password" /></div>' +
+              '<button type="submit" id="ad-login-btn" class="btn btn-navy btn-block">Sign In to Live Desk</button>' +
+            '</form>' +
+            '<div class="muted" style="font-size:11.5px;margin-top:12px;text-align:center;">No public sign-up. Forgot password? Reset from Supabase Dashboard → Authentication → Users.</div>';
+        } else {
+          box.innerHTML =
+            '<div style="text-align:center;font-size:34px;margin-bottom:4px;">⚙️</div>' +
+            '<h2 style="margin:0 0 6px;text-align:center;">Demo Admin Desk</h2>' +
+            '<p class="muted" style="margin:0 0 12px;text-align:center;"><code>supabase-config.js</code> is not configured yet. Real Supabase Email Login activates automatically once connected.</p>' +
+            '<div class="alert alert-amber" style="font-size:12px;margin-bottom:12px;"><span>ℹ️</span><span>Local preview PIN: <strong>2026</strong>. Do NOT save real confidential phone numbers in demo mode.</span></div>' +
+            '<form onsubmit="unlockAdminDemo(event)">' +
+              '<input id="admin-pin-in" type="password" class="input" placeholder="Enter Demo PIN" style="text-align:center;font-size:18px;letter-spacing:0.25em;margin-bottom:10px;" required />' +
+              '<button type="submit" class="btn btn-navy btn-block">Open Demo Admin</button>' +
+            '</form>';
+        }
+      }
+
+      window.signInAdminCloud = async function (e) {
+        e.preventDefault();
+        var btn = document.getElementById('ad-login-btn');
+        btn.disabled = true; btn.textContent = 'Signing in...';
+        try {
+          var email = document.getElementById('ad-email').value.trim();
+          var pass = document.getElementById('ad-pass').value;
+          var res = await sb.auth.signInWithPassword({ email: email, password: pass });
+          if (res.error) throw res.error;
+          adminUserEmail = (res.data.user && res.data.user.email) || email;
+          // Test admin RLS privilege against desk_settings or private_vault
+          var test = await sb.from('private_vault').select('ref_id').limit(1);
+          if (test.error) {
+            await sb.auth.signOut();
+            throw new Error('Logged in, but this email does not match is_propind_admin() in supabase-schema-v2.sql.');
+          }
+          adminUnlocked = true;
+          await refreshAdminData(false);
+          toast('Signed in as ' + adminUserEmail);
+        } catch (err) {
+          toast('Sign-in failed: ' + (err.message || 'Check email/password'));
+          btn.disabled = false; btn.textContent = 'Sign In to Live Desk';
+        }
+      };
+
+      window.unlockAdminDemo = function (e) {
+        e.preventDefault();
+        var pin = (document.getElementById('admin-pin-in').value || '').trim();
+        if (pin === String(state.settings.adminPin || '2026')) {
+          adminUnlocked = true;
+          renderAdminView();
+          toast('Demo Admin Desk opened');
+        } else {
+          toast('Incorrect demo PIN (default: 2026).');
+        }
+      };
+
+      window.signOutAdmin = async function () {
+        if (CLOUD_MODE && sb) {
+          try { await sb.auth.signOut(); } catch (e) {}
+          state.inbox = [];
+          state.vault = {};
+          state.properties = state.properties.filter(function (p) { return p.status === 'live'; });
+          state.requirements = state.requirements.filter(function (r) { return r.status === 'live'; });
+        }
+        adminUnlocked = false;
+        adminUserEmail = '';
+        updateBadges();
+        renderAdminView();
+        toast('Signed out securely');
+      };
+
+      window.switchAdminTab = function (t) {
+        currentAdminTab = t;
+        ['inbox', 'vault', 'matcher', 'settings'].forEach(function (k) {
+          document.getElementById('ad-' + k).classList.toggle('hidden', k !== t);
+        });
+        document.querySelectorAll('#admin-panel .sub-tab').forEach(function (b) {
+          b.classList.toggle('active', b.getAttribute('data-atab') === t);
+        });
+        renderAdminView();
+      };
+
+      function renderAdminView() {
+        document.getElementById('admin-lock').classList.toggle('hidden', adminUnlocked);
+        document.getElementById('admin-panel').classList.toggle('hidden', !adminUnlocked);
+        if (!adminUnlocked) { renderAdminLockBox(); return; }
+
+        document.getElementById('ad-mode-sub').textContent = CLOUD_MODE
+          ? ('Live Supabase Cloud • Signed in as ' + (adminUserEmail || 'Admin'))
+          : 'Local Demo Preview Mode (connect supabase-config.js for live Pan-India sync)';
+        document.getElementById('ad-sync-btn').classList.toggle('hidden', !CLOUD_MODE);
+
+        var pendP = state.properties.filter(function (p) { return p.status === 'pending'; }).length;
+        var pendR = state.requirements.filter(function (r) { return r.status === 'pending'; }).length;
+        var newM = state.inbox.filter(function (m) { return m.status === 'New'; }).length;
+        document.getElementById('at-inbox-cnt').textContent = newM ? '(' + newM + ')' : '';
+        document.getElementById('at-pend-cnt').textContent = (pendP + pendR) ? '(' + (pendP + pendR) + ')' : '';
+
+        if (currentAdminTab === 'inbox') renderAdminInbox();
+        if (currentAdminTab === 'vault') renderAdminVault();
+        if (currentAdminTab === 'matcher') renderAdminMatcher();
+        if (currentAdminTab === 'settings') renderAdminSettings();
+      }
+
+      function renderAdminInbox() {
+        var el = document.getElementById('ad-inbox');
+        if (!state.inbox.length) {
+          el.innerHTML = '<div class="panel" style="text-align:center;padding:30px;">No private messages yet. Messages submitted through "Contact Vignesh R" appear here live.</div>';
+          return;
+        }
+        el.innerHTML = '<div class="table-wrap"><table><thead><tr><th>Ticket / Time</th><th>Sender (Private)</th><th>Ref</th><th>Message</th><th>Status</th><th>Action</th></tr></thead><tbody>' +
+          state.inbox.map(function (m, i) {
+            return '<tr>' +
+              '<td><strong>' + esc(m.ticket) + '</strong><br><span class="muted">' + esc(m.ts) + '</span></td>' +
+              '<td><strong>' + esc(m.name) + '</strong> (' + esc(m.role) + ')<br>📞 ' + esc(m.phone) + (m.email ? '<br>✉️ ' + esc(m.email) : '') + '</td>' +
+              '<td><span class="tag tag-soft-blue">' + esc(m.refId) + '</span><br><span class="muted">' + esc(m.type) + '</span></td>' +
+              '<td style="max-width:260px;">' + esc(m.message) + '</td>' +
+              '<td><select class="select" style="min-width:120px;" onchange="setMsgStatus(' + i + ', this.value)">' +
+                ['New', 'Contacted', 'Site Visit', 'Closed'].map(function (st) {
+                  return '<option ' + (m.status === st ? 'selected' : '') + '>' + st + '</option>';
+                }).join('') +
+              '</select></td>' +
+              '<td><button class="btn btn-danger btn-sm" onclick="delMsg(' + i + ')">Delete</button></td>' +
+            '</tr>';
+          }).join('') + '</tbody></table></div>';
+      }
+      window.setMsgStatus = async function (i, st) {
+        var m = state.inbox[i]; if (!m) return;
+        try {
+          if (CLOUD_MODE) {
+            var res = await sb.from('admin_inbox').update({ status: st }).eq('id', m.dbId);
+            if (res.error) throw res.error;
+          }
+          m.status = st;
+          if (!CLOUD_MODE) saveLocalDemoState();
+          updateBadges(); renderAdminView(); toast('Status updated to ' + st);
+        } catch (err) { toast('Update failed: ' + err.message); }
+      };
+      window.delMsg = async function (i) {
+        var m = state.inbox[i]; if (!m) return;
+        if (!confirm('Delete message ' + m.ticket + '?')) return;
+        try {
+          if (CLOUD_MODE) {
+            var res = await sb.from('admin_inbox').delete().eq('id', m.dbId);
+            if (res.error) throw res.error;
+          }
+          state.inbox.splice(i, 1);
+          if (!CLOUD_MODE) saveLocalDemoState();
+          updateBadges(); renderAdminView(); toast('Message deleted');
+        } catch (err) { toast('Delete failed: ' + err.message); }
+      };
+
+      function renderAdminVault() {
+        var el = document.getElementById('ad-vault');
+        var pPending = state.properties.filter(function (p) { return p.status === 'pending'; });
+        var rPending = state.requirements.filter(function (r) { return r.status === 'pending'; });
+        var html = '<h3 style="margin:0 0 10px;">Pending Review Queue (' + (pPending.length + rPending.length) + ')</h3>';
+
+        if (!pPending.length && !rPending.length) {
+          html += '<div class="alert alert-emerald" style="margin-bottom:18px;"><span>✓</span><span>Zero pending submissions. Any new seller property or buyer requirement lands here first with private contact details locked inside the Vault.</span></div>';
+        } else {
+          html += '<div class="grid-2" style="margin-bottom:18px;">';
+          pPending.forEach(function (p) {
+            var v = state.vault[p.id] || {};
+            html += '<div class="panel"><span class="tag tag-amber">Pending Property • ' + esc(p.id) + '</span>' +
+              '<h4 style="margin:8px 0 4px;">' + esc(p.title) + '</h4>' +
+              '<div class="muted">' + esc(p.city) + ' • ' + fmtPrice(p.priceCr, p.purpose) + ' • ' + esc(p.area) + '</div>' +
+              '<div class="vault-box" style="margin-top:8px;"><strong>Private Owner Vault:</strong><br>Name: ' + esc(v.name || '—') + ' | Phone: ' + esc(v.phone || '—') + (v.email ? ' | ' + esc(v.email) : '') + (v.address ? '<br>Address/Survey: ' + esc(v.address) : '') + '</div>' +
+              '<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">' +
+                '<button class="btn btn-primary btn-sm" onclick="approveItem(\'prop\',\'' + esc(p.id) + '\')">Approve & Publish Blind Teaser</button>' +
+                '<button class="btn btn-danger btn-sm" onclick="removeItem(\'prop\',\'' + esc(p.id) + '\')">Reject & Delete</button>' +
+              '</div></div>';
+          });
+          rPending.forEach(function (r) {
+            var v = state.vault[r.id] || {};
+            html += '<div class="panel"><span class="tag tag-amber">Pending Requirement • ' + esc(r.id) + '</span>' +
+              '<h4 style="margin:8px 0 4px;">' + esc(r.title) + '</h4>' +
+              '<div class="muted">' + esc(r.city) + ' • Budget: ' + fmtPrice(r.budgetCr, r.purpose) + '</div>' +
+              '<div class="vault-box" style="margin-top:8px;"><strong>Private Buyer Vault:</strong><br>Name: ' + esc(v.name || '—') + ' | Phone: ' + esc(v.phone || '—') + (v.email ? ' | ' + esc(v.email) : '') + '</div>' +
+              '<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">' +
+                '<button class="btn btn-primary btn-sm" onclick="approveItem(\'req\',\'' + esc(r.id) + '\')">Approve & Publish Anonymous</button>' +
+                '<button class="btn btn-danger btn-sm" onclick="removeItem(\'req\',\'' + esc(r.id) + '\')">Reject & Delete</button>' +
+              '</div></div>';
+          });
+          html += '</div>';
+        }
+
+        var liveProps = state.properties.filter(function (x) { return x.status === 'live'; });
+        html += '<h3 style="margin:14px 0 10px;">Live Properties (' + liveProps.length + ')</h3>';
+        html += '<div class="table-wrap"><table><thead><tr><th>ID</th><th>Title</th><th>Type</th><th>Value</th><th>Origin</th><th>Vault</th><th>Action</th></tr></thead><tbody>' +
+          (liveProps.length ? liveProps.map(function (p) {
+            var v = state.vault[p.id];
+            return '<tr><td><strong>' + esc(p.id) + '</strong></td><td>' + esc(p.title) + '</td><td>' + esc(p.type) + '</td><td>' + fmtPrice(p.priceCr, p.purpose) + '</td>' +
+              '<td>' + (p.isSample ? '<span class="tag tag-soft-amber">Sample</span>' : '<span class="tag tag-soft-emerald">Real</span>') + '</td>' +
+              '<td>' + (v ? esc(v.name + ' / ' + v.phone) : '<span class="muted">Demo</span>') + '</td>' +
+              '<td><button class="btn btn-danger btn-sm" onclick="removeItem(\'prop\',\'' + esc(p.id) + '\')">Delete</button></td></tr>';
+          }).join('') : '<tr><td colspan="7" style="text-align:center;" class="muted">No live properties yet.</td></tr>') + '</tbody></table></div>';
+
+        var liveReqs = state.requirements.filter(function (x) { return x.status === 'live'; });
+        html += '<h3 style="margin:18px 0 10px;">Live Buyer Requirements (' + liveReqs.length + ')</h3>';
+        html += '<div class="table-wrap"><table><thead><tr><th>ID</th><th>Mandate</th><th>Hub</th><th>Budget</th><th>Origin</th><th>Vault</th><th>Action</th></tr></thead><tbody>' +
+          (liveReqs.length ? liveReqs.map(function (r) {
+            var v = state.vault[r.id];
+            return '<tr><td><strong>' + esc(r.id) + '</strong></td><td>' + esc(r.title) + '</td><td>' + esc(r.city) + '</td><td>' + fmtPrice(r.budgetCr, r.purpose) + '</td>' +
+              '<td>' + (r.isSample ? '<span class="tag tag-soft-amber">Sample</span>' : '<span class="tag tag-soft-emerald">Real</span>') + '</td>' +
+              '<td>' + (v ? esc(v.name + ' / ' + v.phone) : '<span class="muted">Demo</span>') + '</td>' +
+              '<td><button class="btn btn-danger btn-sm" onclick="removeItem(\'req\',\'' + esc(r.id) + '\')">Delete</button></td></tr>';
+          }).join('') : '<tr><td colspan="7" style="text-align:center;" class="muted">No live requirements yet.</td></tr>') + '</tbody></table></div>';
+
+        el.innerHTML = html;
+      }
+
+      window.approveItem = async function (kind, id) {
+        try {
+          if (CLOUD_MODE) {
+            var tbl = kind === 'prop' ? 'properties_public' : 'requirements_public';
+            var res = await sb.from(tbl).update({ status: 'live' }).eq('id', id);
+            if (res.error) throw res.error;
+          }
+          var arr = kind === 'prop' ? state.properties : state.requirements;
+          var item = arr.find(function (x) { return x.id === id; });
+          if (item) item.status = 'live';
+          if (!CLOUD_MODE) saveLocalDemoState();
+          updateBadges(); renderAdminView(); renderHeroStats(); populateCityFilter(); renderExplore(); renderRequirements();
+          toast(id + ' approved & live!');
+        } catch (err) { toast('Approve failed: ' + err.message); }
+      };
+
+      window.removeItem = async function (kind, id) {
+        if (!confirm('Delete ' + id + ' and its Vault contact permanently?')) return;
+        try {
+          if (CLOUD_MODE) {
+            var tbl = kind === 'prop' ? 'properties_public' : 'requirements_public';
+            var r1 = await sb.from(tbl).delete().eq('id', id);
+            if (r1.error) throw r1.error;
+            await sb.from('private_vault').delete().eq('ref_id', id);
+          }
+          if (kind === 'prop') state.properties = state.properties.filter(function (x) { return x.id !== id; });
+          else state.requirements = state.requirements.filter(function (x) { return x.id !== id; });
+          delete state.vault[id];
+          if (!CLOUD_MODE) saveLocalDemoState();
+          updateBadges(); renderAdminView(); renderHeroStats(); populateCityFilter(); renderExplore(); renderRequirements();
+          toast('Removed ' + id);
+        } catch (err) { toast('Delete failed: ' + err.message); }
+      };
+
+      function renderAdminMatcher() {
+        var el = document.getElementById('ad-matcher');
+        var props = state.properties.filter(function (p) { return p.status === 'live'; });
+        var reqs = state.requirements.filter(function (r) { return r.status === 'live'; });
+        var matches = [];
+        reqs.forEach(function (r) {
+          props.forEach(function (p) {
+            var score = 0;
+            if (p.type === r.type) score += 35;
+            if (p.purpose === r.purpose) score += 25;
+            var rCity = (r.city || '').toLowerCase();
+            if (rCity.indexOf((p.city || '').toLowerCase()) !== -1 || rCity.indexOf((p.state || '').toLowerCase()) !== -1) score += 25;
+            if (p.priceCr <= r.budgetCr * 1.15) score += 15;
+            if (score >= 60) matches.push({ r: r, p: p, score: score });
+          });
+        });
+        matches.sort(function (a, b) { return b.score - a.score; });
+        if (!matches.length) { el.innerHTML = '<div class="panel">No high-score matches found yet.</div>'; return; }
+        window._matchNotes = [];
+        el.innerHTML = '<div class="table-wrap"><table><thead><tr><th>Score</th><th>Buyer Requirement</th><th>Matching Property</th><th>Action</th></tr></thead><tbody>' +
+          matches.slice(0, 20).map(function (m, idx) {
+            window._matchNotes[idx] = 'Hi, mediated intro via ' + (state.settings.mediatorName || 'Vignesh R') + ':\nProperty ' + m.p.id + ' (' + m.p.title + ' • ' + fmtPrice(m.p.priceCr, m.p.purpose) + ') matches Buyer Mandate ' + m.r.id + ' (' + m.r.title + ' • Budget ' + fmtPrice(m.r.budgetCr, m.r.purpose) + ').';
+            return '<tr><td><span class="tag tag-emerald">' + m.score + '%</span></td>' +
+              '<td><strong>' + esc(m.r.id) + '</strong> — ' + esc(m.r.title) + '<br><span class="muted">' + esc(m.r.city) + ' • ' + fmtPrice(m.r.budgetCr, m.r.purpose) + '</span></td>' +
+              '<td><strong>' + esc(m.p.id) + '</strong> — ' + esc(m.p.title) + '<br><span class="muted">' + esc(m.p.city) + ' • ' + fmtPrice(m.p.priceCr, m.p.purpose) + '</span></td>' +
+              '<td><button class="btn btn-outline btn-sm" onclick="copyMatchNote(' + idx + ')">Copy Intro Note</button></td></tr>';
+          }).join('') + '</tbody></table></div>';
+      }
+      window.copyMatchNote = function (idx) {
+        if (window._matchNotes && window._matchNotes[idx]) window.copyText(window._matchNotes[idx], 'Intro note copied!');
+      };
+
+      function renderAdminSettings() {
+        var s = state.settings;
+        var extraAuth = CLOUD_MODE
+          ? '<hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">' +
+            '<h4 style="margin:0 0 8px;">Update Admin Login Password</h4>' +
+            '<form onsubmit="updateAdminPassword(event)" style="display:flex;gap:8px;flex-wrap:wrap;">' +
+              '<input id="st-newpass" type="password" class="input" minlength="8" required placeholder="New strong password (8+ chars)" style="flex:1;min-width:180px;" />' +
+              '<button type="submit" class="btn btn-navy btn-sm">Update Password</button>' +
+            '</form>'
+          : '<div class="field" style="margin-bottom:12px;"><label>Demo PIN</label><input id="st-pin" class="input" value="' + esc(s.adminPin) + '" required minlength="4" /></div>';
+
+        document.getElementById('ad-settings').innerHTML =
+          '<div class="grid-2">' +
+            '<div class="panel">' +
+              '<h3 style="margin:0 0 10px;">Exclusive Mediator Contact Card</h3>' +
+              '<p class="muted" style="margin:0 0 12px;">' + (CLOUD_MODE ? 'Synced globally to Supabase <code>desk_settings</code>. Leave phone/WhatsApp/email blank for message-only mode.' : 'Local demo profile.') + '</p>' +
+              '<form onsubmit="saveMediatorSettings(event)">' +
+                '<div class="field" style="margin-bottom:8px;"><label>Mediator Display Name</label><input id="st-name" class="input" value="' + esc(s.mediatorName) + '" required /></div>' +
+                '<div class="field" style="margin-bottom:8px;"><label>Live Call Phone (Optional)</label><input id="st-phone" class="input" value="' + esc(s.phone) + '" placeholder="+91 ..." /></div>' +
+                '<div class="field" style="margin-bottom:8px;"><label>Live WhatsApp Number with 91 (Optional)</label><input id="st-wa" class="input" value="' + esc(s.whatsapp) + '" placeholder="91XXXXXXXXXX" /></div>' +
+                '<div class="field" style="margin-bottom:8px;"><label>Live Email (Optional)</label><input id="st-email" class="input" type="email" value="' + esc(s.email) + '" placeholder="name@domain.com" /></div>' +
+                '<div class="field" style="margin-bottom:12px;"><label>Desk Base / Coverage Label</label><input id="st-city" class="input" value="' + esc(s.baseCity) + '" /></div>' +
+                (CLOUD_MODE ? '' : extraAuth) +
+                '<button type="submit" class="btn btn-primary btn-block">Save Contact Settings</button>' +
+              '</form>' +
+              (CLOUD_MODE ? extraAuth : '') +
+            '</div>' +
+            '<div class="panel">' +
+              '<h3 style="margin:0 0 10px;">Data Tools &amp; Sample Listings</h3>' +
+              '<div class="alert ' + (CLOUD_MODE ? 'alert-emerald' : 'alert-amber') + '" style="font-size:12px;margin-bottom:12px;">' +
+                '<span>' + (CLOUD_MODE ? '✅' : '⚠️') + '</span><span>' +
+                (CLOUD_MODE ? 'Connected to live Supabase PostgreSQL with Row Level Security. Export JSON backups periodically.' : 'Running in localStorage demo preview. Connect <code>supabase-config.js</code> for live multi-user sync.') +
+                '</span></div>' +
+              '<div style="display:flex;flex-direction:column;gap:8px;">' +
+                '<button class="btn btn-navy" onclick="exportBackupJSON()">⬇️ Download JSON Data Backup</button>' +
+                '<button class="btn btn-outline" onclick="seedSampleCloud()">🌱 Load 14 Sample Properties + 6 Mandates</button>' +
+                '<button class="btn btn-outline" onclick="clearSampleData()">🧹 Clear All Sample Demo Listings</button>' +
+                (CLOUD_MODE ? '' : '<button class="btn btn-danger" onclick="resetAllDemo()">↺ Reset Local Demo State</button>') +
+              '</div>' +
+            '</div>' +
+          '</div>';
+      }
+
+      window.saveMediatorSettings = async function (e) {
+        e.preventDefault();
+        var next = {
+          mediatorName: document.getElementById('st-name').value.trim() || 'Vignesh R',
+          phone: document.getElementById('st-phone').value.trim(),
+          whatsapp: document.getElementById('st-wa').value.trim(),
+          email: document.getElementById('st-email').value.trim(),
+          baseCity: document.getElementById('st-city').value.trim()
+        };
+        try {
+          if (CLOUD_MODE) {
+            var res = await sb.from('desk_settings').upsert({
+              id: 1, mediator_name: next.mediatorName, phone: next.phone,
+              whatsapp: next.whatsapp, email: next.email, base_city: next.baseCity,
+              updated_at: new Date().toISOString()
+            });
+            if (res.error) throw res.error;
+          } else {
+            next.adminPin = document.getElementById('st-pin').value.trim() || '2026';
+            state.settings.adminPin = next.adminPin;
+          }
+          state.settings.mediatorName = next.mediatorName;
+          state.settings.phone = next.phone;
+          state.settings.whatsapp = next.whatsapp;
+          state.settings.email = next.email;
+          state.settings.baseCity = next.baseCity;
+          if (!CLOUD_MODE) saveLocalDemoState();
+          syncBranding(); toast('Contact settings saved globally!');
+        } catch (err) { toast('Save failed: ' + err.message); }
+      };
+
+      window.updateAdminPassword = async function (e) {
+        e.preventDefault();
+        if (!CLOUD_MODE) return;
+        var np = document.getElementById('st-newpass').value;
+        try {
+          var res = await sb.auth.updateUser({ password: np });
+          if (res.error) throw res.error;
+          document.getElementById('st-newpass').value = '';
+          toast('Admin password updated!');
+        } catch (err) { toast('Password update failed: ' + err.message); }
+      };
+
+      window.seedSampleCloud = async function () {
+        if (!confirm('Load 14 sample commercial listings & 6 buyer requirements (marked "Sample")?')) return;
+        try {
+          if (CLOUD_MODE) {
+            var pRows = sampleProperties().map(function (p) {
+              return {
+                id: p.id, status: 'live', is_sample: true, title: p.title, type: p.type,
+                city: p.city, state: p.state, corridor: p.corridor, purpose: p.purpose,
+                price_cr: p.priceCr, area: p.area, specs: p.specs, description: p.desc,
+                docs_summary: p.docs
+              };
+            });
+            var rRows = sampleRequirements().map(function (r) {
+              return {
+                id: r.id, status: 'live', is_sample: true, title: r.title, city: r.city,
+                type: r.type, purpose: r.purpose, budget_cr: r.budgetCr, area: r.area, notes: r.notes
+              };
+            });
+            var r1 = await sb.from('properties_public').upsert(pRows);
+            if (r1.error) throw r1.error;
+            var r2 = await sb.from('requirements_public').upsert(rRows);
+            if (r2.error) throw r2.error;
+            await refreshAdminData(false);
+          } else {
+            var existingP = {}; state.properties.forEach(function (x) { existingP[x.id] = true; });
+            sampleProperties().forEach(function (x) { if (!existingP[x.id]) state.properties.push(x); });
+            var existingR = {}; state.requirements.forEach(function (x) { existingR[x.id] = true; });
+            sampleRequirements().forEach(function (x) { if (!existingR[x.id]) state.requirements.push(x); });
+            saveLocalDemoState(); renderAdminView(); renderHeroStats();
+          }
+          populateCityFilter(); renderExplore(); renderRequirements();
+          toast('Sample listings loaded!');
+        } catch (err) { toast('Seed failed: ' + err.message); }
+      };
+
+      window.clearSampleData = async function () {
+        if (!confirm('Remove all sample demo listings & requirements? Your real entries stay safe.')) return;
+        try {
+          if (CLOUD_MODE) {
+            var r1 = await sb.from('properties_public').delete().eq('is_sample', true);
+            if (r1.error) throw r1.error;
+            var r2 = await sb.from('requirements_public').delete().eq('is_sample', true);
+            if (r2.error) throw r2.error;
+            await refreshAdminData(false);
+          } else {
+            state.properties = state.properties.filter(function (p) { return !p.isSample; });
+            state.requirements = state.requirements.filter(function (r) { return !r.isSample; });
+            saveLocalDemoState(); renderAdminView(); renderHeroStats();
+          }
+          populateCityFilter(); renderExplore(); renderRequirements();
+          toast('Sample listings cleared!');
+        } catch (err) { toast('Clear failed: ' + err.message); }
+      };
+
+      window.exportBackupJSON = function () {
+        var blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'propind-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+        a.click(); URL.revokeObjectURL(a.href);
+        toast('Backup downloaded!');
+      };
+
+      window.resetAllDemo = function () {
+        if (CLOUD_MODE) return;
+        if (!confirm('Reset local demo back to defaults?')) return;
+        localStorage.removeItem(LOCAL_STORE_KEY);
+        loadLocalDemoState();
+        syncBranding(); renderHeroStats(); populateCityFilter(); renderExplore(); renderRequirements(); renderAdminView();
+        toast('Demo reset complete.');
+      };
+
+      /* ---------------- BOOT ---------------- */
+      (async function boot() {
+        if (CLOUD_MODE) {
+          syncBranding();
+          try {
+            var sess = await sb.auth.getSession();
+            if (sess.data && sess.data.session && sess.data.session.user) {
+              var test = await sb.from('private_vault').select('ref_id').limit(1);
+              if (!test.error) {
+                adminUnlocked = true;
+                adminUserEmail = sess.data.session.user.email || '';
+              }
+            }
+          } catch (e) {}
+          await refreshPublicData(false);
+          if (adminUnlocked) await refreshAdminData(false);
+        } else {
+          loadLocalDemoState();
+          syncBranding();
+          renderHeroStats();
+          populateCityFilter();
+          renderExplore();
+          renderRequirements();
+        }
+        updateBadges();
+        calcLand(); calcYield(); calcEMI();
+        renderAdminLockBox();
+      })();
+    })();
+  </script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
